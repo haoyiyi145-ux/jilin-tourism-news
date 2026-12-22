@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#9E2A2F">
-  <meta name="description" content="吉林文旅资讯日报：每天整理悠游吉林、长春文旅、吉林发布、吉林省政府网、南关发布、动燃二道、吉林省文旅的公开资讯。">
-  <meta property="og:title" content="吉林文旅资讯 · 每日更新">
+  <meta name="description" content="香港商报吉林省办事处内部使用：香港商报吉林办·每日事件，每天整理悠游吉林、长春文旅、吉林发布、吉林省政府网、南关发布、动燃二道、吉林省文旅的公开资讯。">
+  <meta property="og:title" content="香港商报吉林办·每日事件（内部使用）">
   <meta property="og:description" content="每天整理吉林文旅、政务、冰雪、大冬会相关公开资讯，点击直达原文和来源主页。">
   <meta property="og:type" content="website">
-  <title>吉林文旅资讯 · 每日更新</title>
+  <title>香港商报吉林办·每日事件</title>
   <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
@@ -16,14 +16,13 @@
     <header class="topbar">
       <div class="topbar-inner">
         <div class="brand">
-          <div class="brand-mark">吉</div>
           <div>
-            <h1>吉林文旅资讯</h1>
-            <p>每日更新 · 内部参考</p>
+            <h1>香港商报吉林办·每日事件</h1>
+            <p>香港商报吉林省办事处 · 内部使用</p>
           </div>
         </div>
         <div class="topbar-right">
-          <span class="pill">免费 · 无登录</span>
+          <span class="pill">内部使用</span>
           <button class="icon-btn" id="refreshBtn" type="button" aria-label="刷新数据">↻ 刷新</button>
         </div>
       </div>
@@ -34,7 +33,7 @@
         <div>
           <p class="eyebrow">DAILY BRIEF</p>
           <h2 id="pageDate">—</h2>
-          <p class="intro-note">自动汇总 7 个公开来源，点击标题读原文，点击来源看主页。</p>
+          <p class="intro-note">自动汇总 7 个公开来源，每天 07:30—21:30 每 2 小时更新；页面每 30 分钟自动检查；点击标题读原文，点击来源看主页。</p>
         </div>
         <div class="intro-stats">
           <div class="stat"><span id="todayCount">—</span><small>今日更新</small></div>
@@ -42,6 +41,8 @@
           <div class="stat"><span id="sourceCount">7</span><small>信息来源</small></div>
         </div>
       </section>
+
+      <div id="staleNotice" class="notice" hidden></div>
 
       <section class="panel featured-panel">
         <div class="section-head">
@@ -97,7 +98,8 @@
     </main>
 
     <footer class="footer">
-      <p>吉林文旅资讯 · 内部参考 · 数据来自公开政府网站</p>
+      <p>香港商报吉林省办事处 · 内部使用 · 请勿外传</p>
+      <p>香港商报吉林办·每日事件 · 数据来自公开政府网站</p>
       <p id="updatedAt">更新时间：—</p>
     </footer>
   </div>
