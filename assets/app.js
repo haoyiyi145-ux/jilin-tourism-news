@@ -81,6 +81,23 @@
     $("totalCount").textContent = d.total ?? (d.items || []).length;
     $("sourceCount").textContent = (d.sources || []).length;
     $("updatedAt").textContent = d.updated_at ? `更新时间：${new Date(d.updated_at).toLocaleString("zh-CN", { hour12: false })}` : "更新时间：—";
+    const notice = $("staleNotice");
+    if (notice) {
+      const updated = d.updated_at ? new Date(d.updated_at) : null;
+      if (updated && !Number.isNaN(updated.getTime())) {
+        const hours = (Date.now() - updated.getTime()) / 3600000;
+        if (hours > 12) {
+          notice.hidden = false;
+          notice.innerHTML = `<strong>数据可能未更新：</strong>最后更新已超过 ${Math.floor(hours)} 小时。自动任务可能因网络或源站异常失败，请联系管理员在 GitHub Actions 手动运行，或检查页面右侧更新时间。`;
+        } else {
+          notice.hidden = true;
+          notice.innerHTML = "";
+        }
+      } else {
+        notice.hidden = true;
+        notice.innerHTML = "";
+      }
+    }
   }
 
   function renderFilters() {
@@ -229,7 +246,7 @@
       toast("暂无内容可复制");
       return;
     }
-    const lines = [`【吉林文旅资讯】${dateFull(todayStr())}`, ""];
+    const lines = [`【香港商报吉林办·每日事件】${dateFull(todayStr())}`, ""];
     items.forEach((it, i) => {
       lines.push(`${i + 1}. ${it.title}（${it.source_name}）`);
       lines.push(it.url);
@@ -261,5 +278,7 @@
       state.query = e.target.value.trim();
       renderNews();
     });
+    // 页面保持打开时，每 30 分钟自动检查一次新数据
+    setInterval(load, 30 * 60 * 1000);
   });
 })();
