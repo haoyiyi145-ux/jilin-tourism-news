@@ -1,64 +1,57 @@
 {
-  "updated_at": "2026-12-22T13:10+08:00",
+  "updated_at": "2026-12-22T15:29+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 52,
-  "today_count": 3,
+  "total": 176,
+  "today_count": 10,
   "sources": [
     {
       "id": "jlfabu",
       "name": "吉林发布",
       "type": "微信公众号",
       "note": "官网同步",
-      "home": "http://www.jl.gov.cn/",
-      "top_weight": 1.1
+      "home": "http://www.jl.gov.cn/"
     },
     {
       "id": "jlgov",
       "name": "吉林省政府网",
       "type": "政府网站",
       "note": "政务公开",
-      "home": "http://www.jl.gov.cn/",
-      "top_weight": 1.0
+      "home": "http://www.jl.gov.cn/"
     },
     {
       "id": "youyou",
       "name": "悠游吉林",
       "type": "微信公众号",
       "note": "官网同步",
-      "home": "http://whhlyt.jl.gov.cn/",
-      "top_weight": 1.2
+      "home": "http://whhlyt.jl.gov.cn/"
     },
     {
       "id": "jlwh",
       "name": "吉林省文旅",
       "type": "政府网站",
       "note": "通知公告",
-      "home": "http://whhlyt.jl.gov.cn/",
-      "top_weight": 0.7
+      "home": "http://whhlyt.jl.gov.cn/"
     },
     {
       "id": "ccwh",
       "name": "长春文旅",
       "type": "微信公众号",
       "note": "官网同步",
-      "home": "http://wglj.changchun.gov.cn/",
-      "top_weight": 1.1
+      "home": "http://wglj.changchun.gov.cn/"
     },
     {
       "id": "nanguan",
       "name": "南关发布",
       "type": "微信公众号",
       "note": "官网同步",
-      "home": "http://www.nanguan.gov.cn/",
-      "top_weight": 1.0
+      "home": "http://www.nanguan.gov.cn/"
     },
     {
       "id": "erdao",
       "name": "动燃二道",
       "type": "微信公众号",
       "note": "官网同步",
-      "home": "http://www.ccerdao.gov.cn/",
-      "top_weight": 1.0
+      "home": "http://www.ccerdao.gov.cn/"
     }
   ],
   "items": [
@@ -86,6 +79,41 @@
       "source_name": "吉林省政府网",
       "source_type": "政府网站",
       "source_home": "http://www.jl.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "连茂君到榆树市调研",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261222_3537743.html",
+      "date": "2026-12-22",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "深化理论铸根基 学用结合强担当——二道区直机关工委开展党...",
+      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202612/t20261222_3537943.html",
+      "date": "2026-12-22",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "省政府召开全省重点企业座谈会",
+      "url": "http://www.jl.gov.cn/szyw/jlyw/sp/202612/t20261222_3696862.html",
+      "date": "2026-12-22",
+      "source": "jlfabu",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
       "is_top": false
     },
     {
@@ -100,18 +128,54 @@
       "is_top": false
     },
     {
-      "title": "冰雪之约，全城作答——长春市高标准精细化推进大冬会各项筹备冲...",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/tpxw/202612/t20261221_3537676.html",
-      "date": "2026-12-21",
-      "source": "ccwh",
+      "title": "2026看东辽：产业蓄势崛起 项目提速增效",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261222_3697008.html",
+      "date": "2026-12-22",
+      "source": "jlgov",
       "tags": [
-        "大冬会",
-        "冰雪"
+        "产业"
       ],
-      "source_name": "长春文旅",
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "黄泥河镇：一个菌乡的富民“链曲”",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261222_3696766.html",
+      "date": "2026-12-22",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "白城市深化养老服务突出问题整治——守护最暖“桑榆情”",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261222_3696765.html",
+      "date": "2026-12-22",
+      "source": "jlgov",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "以训促学强本领 以考促练提效能——二道区开展政务服务专项培...",
+      "url": "http://www.ccerdao.gov.cn/gzdt/bmdt1/202612/t20261222_3537941.html",
+      "date": "2026-12-22",
+      "source": "erdao",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "动燃二道",
       "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": true
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
     },
     {
       "title": "关于2026年拟评定为高等级景区村、乡村旅游经营单位和丙级旅游民宿服务质量等级名单的公示",
@@ -126,20 +190,42 @@
       "source_name": "吉林省文旅",
       "source_type": "政府网站",
       "source_home": "http://whhlyt.jl.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "申洪业调研南关区、净月高新区长春大冬会亮化提升工作",
+      "url": "https://mp.weixin.qq.com/s/3ppZioXfed9k7paCVfhyWg",
+      "date": "2026-12-21",
+      "source": "nanguan",
+      "tags": [
+        "大冬会",
+        "公众号"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "冬闲变冬忙 沃野起新潮——我省冬季农业生产一线见闻",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261221_3696522.html",
+      "date": "2026-12-21",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
       "is_top": false
     },
     {
-      "title": "关于2026年高等级乡村旅游经营单位和丙级旅游民宿复核结果的公示",
-      "url": "http://whhlyt.jl.gov.cn/zwgk/xxgs/202612/t20261221_9767842.html",
+      "title": "烟火升腾处 安全入万家——我省燃气安全工作走笔",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261221_3696386.html",
       "date": "2026-12-21",
-      "source": "jlwh",
-      "tags": [
-        "文旅",
-        "政策"
-      ],
-      "source_name": "吉林省文旅",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
       "source_type": "政府网站",
-      "source_home": "http://whhlyt.jl.gov.cn/",
+      "source_home": "http://www.jl.gov.cn/",
       "is_top": false
     },
     {
@@ -150,6 +236,69 @@
       "tags": [
         "文旅"
       ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "通化市加快推进服务业扩能提质",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261221_3696658.html",
+      "date": "2026-12-21",
+      "source": "jlgov",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "通化市：深耕普惠养老 护航银龄幸福",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261221_3696657.html",
+      "date": "2026-12-21",
+      "source": "jlgov",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "辽源市：强化监管优服务 凝心聚力促发展",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261221_3696653.html",
+      "date": "2026-12-21",
+      "source": "jlgov",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "通化市东昌区打造“物联网+安全”智慧养老监管模式",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261221_3696651.html",
+      "date": "2026-12-21",
+      "source": "jlgov",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "延吉市： 断头路通了 民心路畅了",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261221_3696401.html",
+      "date": "2026-12-21",
+      "source": "jlgov",
+      "tags": [],
       "source_name": "吉林省政府网",
       "source_type": "政府网站",
       "source_home": "http://www.jl.gov.cn/",
@@ -169,6 +318,34 @@
       "is_top": false
     },
     {
+      "title": "关于2026年高等级乡村旅游经营单位和丙级旅游民宿复核结果的公示",
+      "url": "http://whhlyt.jl.gov.cn/zwgk/xxgs/202612/t20261221_9767842.html",
+      "date": "2026-12-21",
+      "source": "jlwh",
+      "tags": [
+        "文旅",
+        "政策"
+      ],
+      "source_name": "吉林省文旅",
+      "source_type": "政府网站",
+      "source_home": "http://whhlyt.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "冰雪之约，全城作答——长春市高标准精细化推进大冬会各项筹备冲...",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/tpxw/202612/t20261221_3537676.html",
+      "date": "2026-12-21",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "冰雪"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "顾刚主持召开长春大冬会冲刺阶段调度会：精益求精 精雕细琢 全...",
       "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261221_3537356.html",
       "date": "2026-12-21",
@@ -182,17 +359,46 @@
       "is_top": false
     },
     {
-      "title": "延边州“沐雪之冬”冰雪嘉年华暨和龙老里克“童话故里”活动启幕",
-      "url": "http://www.jl.gov.cn/yaowen/202612/t20261220_3696363.html",
-      "date": "2026-12-20",
-      "source": "jlgov",
+      "title": "央媒眼中的吉林（2026.12.21）丨冰雪赛事赋能城市发展 汽车零部...",
+      "url": "https://mp.weixin.qq.com/s/kxEFeWnpG8jOYNy3IEbASw",
+      "date": "2026-12-21",
+      "source": "ccwh",
       "tags": [
-        "冰雪"
+        "冰雪",
+        "公众号"
       ],
-      "source_name": "吉林省政府网",
-      "source_type": "政府网站",
-      "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "长春市民政局到南关区调研民政工作",
+      "url": "https://mp.weixin.qq.com/s/Q_tjTx5j3Ai_Y1LVPeKI0w",
+      "date": "2026-12-21",
+      "source": "nanguan",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "当好东道主 文明迎大冬｜青伴南关文旅时光——星光集文艺展演精彩上演",
+      "url": "https://mp.weixin.qq.com/s/joqYeR6nNHDU3sGdSmL8vg",
+      "date": "2026-12-21",
+      "source": "nanguan",
+      "tags": [
+        "大冬会",
+        "文旅",
+        "公众号"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
     },
     {
       "title": "全球单体最大碳纤维制品产业基地投入运营",
@@ -205,6 +411,44 @@
       "source_name": "吉林省政府网",
       "source_type": "政府网站",
       "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "首届吉林省“译彩吉林”笔译大赛颁奖典礼在长举行",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261220_3696364.html",
+      "date": "2026-12-20",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "全国多地大屏为长春亮起！",
+      "url": "https://mp.weixin.qq.com/s/idGvjAG0TELO9h5yc55gBg",
+      "date": "2026-12-20",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.20）丨“冰雪+”新场景点亮新雪季 智慧...",
+      "url": "https://mp.weixin.qq.com/s/UgWZ3BYadU76YuJ-QafJpg",
+      "date": "2026-12-20",
+      "source": "ccwh",
+      "tags": [
+        "冰雪",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     },
     {
@@ -221,19 +465,112 @@
       "is_top": false
     },
     {
+      "title": "省委常委会召开会议",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261219_3536568.html",
+      "date": "2026-12-19",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.19）丨全城聚力共迎盛会 绘就和美边境...",
+      "url": "https://mp.weixin.qq.com/s/bdS0SYBzSL4KjHmlAE2I9g",
+      "date": "2026-12-19",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "“冷资源”转为新动能——东北冰雪经济全产业链发展观察",
       "url": "http://whhlyt.jl.gov.cn/stdt/202612/t20261218_9766278.html",
       "date": "2026-12-18",
       "source": "youyou",
       "tags": [
         "冰雪",
-        "文旅",
         "产业"
       ],
       "source_name": "悠游吉林",
       "source_type": "微信公众号",
       "source_home": "http://whhlyt.jl.gov.cn/",
-      "is_top": true
+      "is_top": false
+    },
+    {
+      "title": "省政府召开全省重点企业座谈会 用心用情解决企业急难愁盼问题 推动吉林经济持续向新向优向好发展 胡玉亭出席并讲话",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261218_3696291.html",
+      "date": "2026-12-18",
+      "source": "jlfabu",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "省委常委会召开会议 黄强主持",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261218_3696282.html",
+      "date": "2026-12-18",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "省委常委会召开会议 坚决拥护党中央对邱江涉嫌严重违纪违法进行纪律审查和监察调查的决定 黄强主持",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261218_3696241.html",
+      "date": "2026-12-18",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "2027年1月1日起，《吉林省妇女权益保障条例》正式施行——以法治之力守护每一个“她”",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261218_3695938.html",
+      "date": "2026-12-18",
+      "source": "jlgov",
+      "tags": [
+        "政策"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "吉浙聚电 “池”骋未来 吉浙新能源产学研协同交流活动在长春举行",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261218_3695942.html",
+      "date": "2026-12-18",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "“吉字号”南下记",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261218_3695940.html",
+      "date": "2026-12-18",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
     },
     {
       "title": "长吉双城 冰雪以待——写在长春大冬会开幕倒计时30天之际",
@@ -247,21 +584,41 @@
       "source_name": "悠游吉林",
       "source_type": "微信公众号",
       "source_home": "http://whhlyt.jl.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
-      "title": "“冷资源”转为新动能——东北冰雪经济全产业链发展观察",
-      "url": "http://www.jl.gov.cn/yaowen/202612/t20261218_3695936.html",
+      "title": "黄强在长春调研",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261218_3535867.html",
       "date": "2026-12-18",
-      "source": "jlgov",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "十委大院齐出力 邻里同心迎大冬",
+      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202612/t20261218_3536388.html",
+      "date": "2026-12-18",
+      "source": "erdao",
       "tags": [
-        "冰雪",
-        "文旅",
-        "产业"
+        "大冬会"
       ],
-      "source_name": "吉林省政府网",
-      "source_type": "政府网站",
-      "source_home": "http://www.jl.gov.cn/",
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "长春市二道区工商业联合会（总商会）第十三次会员代表大会召开",
+      "url": "http://www.ccerdao.gov.cn/gzdt/bmdt1/202612/t20261218_3536394.html",
+      "date": "2026-12-18",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
       "is_top": false
     },
     {
@@ -278,12 +635,174 @@
       "is_top": false
     },
     {
+      "title": "央媒眼中的吉林（2026.12.18）丨大冬会志愿服务保障进入冲刺阶段...",
+      "url": "https://mp.weixin.qq.com/s/dxmOiYlfIrtF2m8ocWAw-Q",
+      "date": "2026-12-18",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "民生",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "黄强在长春调研时强调 深挖消费潜力 适当扩大进口 更好满足人民群众对高品质生活的新期待",
       "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261217_3695899.html",
       "date": "2026-12-17",
       "source": "jlfabu",
       "tags": [
         "产业"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "胡玉亭专题研究绿色能源产业跨越式发展工作 加快资源科教优势转化为发展胜势 塑造吉林振兴发展新动能",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261217_3695898.html",
+      "date": "2026-12-17",
+      "source": "jlfabu",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "吉林省职工2026—2027雪季系列活动暨长春工会“幸福汇·冰雪季百万邀约”启动",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261217_3695515.html",
+      "date": "2026-12-17",
+      "source": "jlfabu",
+      "tags": [
+        "冰雪"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "长春2027第33届世界大学生冬季运动会志愿者誓师大会暨出征仪式举行",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261217_3535198.html",
+      "date": "2026-12-17",
+      "source": "ccwh",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "中央安全生产考核巡查组第三组向吉林省反馈考核巡查情况",
+      "url": "http://www.jl.gov.cn/szyw/jlyw/sp/202612/t20261217_3695678.html",
+      "date": "2026-12-17",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "优结构 降成本 增实效——我省加快推动多式联运发展纪实",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261217_3695517.html",
+      "date": "2026-12-17",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "黄强在长春调研",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261217_3535199.html",
+      "date": "2026-12-17",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "连茂君顾刚调研城市照明提升工作",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261217_3535197.html",
+      "date": "2026-12-17",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "民康街道西门里社区驻福里综合养老服务中心正式开业运营",
+      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202612/t20261217_3535889.html",
+      "date": "2026-12-17",
+      "source": "nanguan",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "鸿城街道组织开展冬季消防安全培训",
+      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202612/t20261217_3535898.html",
+      "date": "2026-12-17",
+      "source": "nanguan",
+      "tags": [],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.17）丨长春大冬会志愿者誓师出征仪式举...",
+      "url": "https://mp.weixin.qq.com/s/5JboNBbyGnr5Z42ZAOnwbA",
+      "date": "2026-12-17",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "黄强在长春调研时强调 牢牢抓住就业这个“最大的民生” 让群众有更稳定的工作更满意的收入",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261216_3695509.html",
+      "date": "2026-12-16",
+      "source": "jlfabu",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "长春2027第33届世界大学生冬季运动会志愿者誓师大会暨出征仪式举行 胡玉亭宣布出征",
+      "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261216_3695486.html",
+      "date": "2026-12-16",
+      "source": "jlfabu",
+      "tags": [
+        "大冬会"
       ],
       "source_name": "吉林发布",
       "source_type": "微信公众号",
@@ -304,6 +823,65 @@
       "is_top": false
     },
     {
+      "title": "长春市委常委会召开会议",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261216_3535151.html",
+      "date": "2026-12-16",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "连茂君主持召开市委常委会扩大会议",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261216_3534812.html",
+      "date": "2026-12-16",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "南关区工商业联合会（总商会）第十四次会员代表大会召开",
+      "url": "http://www.nanguan.gov.cn/ywdt/zwdt/zfjs/202612/t20261216_3534831.html",
+      "date": "2026-12-16",
+      "source": "nanguan",
+      "tags": [],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.16）丨长春大冬会倒计时30天 冰雪微笑...",
+      "url": "https://mp.weixin.qq.com/s/HqfpnGa5IWbXpqJ_uxGDjw",
+      "date": "2026-12-16",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "冰雪",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "中央安全生产考核巡查组第三组向吉林省反馈考核巡查情况",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261215_3695208.html",
+      "date": "2026-12-15",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "“30天后，冰雪更青春”2027长春大冬会倒计时30天新闻发布会",
       "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261215_3534587.html",
       "date": "2026-12-15",
@@ -315,19 +893,103 @@
       "source_name": "长春文旅",
       "source_type": "微信公众号",
       "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": true
+      "is_top": false
+    },
+    {
+      "title": "省委常委会召开扩大会议",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261215_3534322.html",
+      "date": "2026-12-15",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "省政府召开党组（扩大）会议、常务会议",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261215_3534321.html",
+      "date": "2026-12-15",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.15）丨雪假带动冬季出游走热 中国一汽...",
+      "url": "https://mp.weixin.qq.com/s/uB62VXtvwHdUcSlVAy3LLA",
+      "date": "2026-12-15",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "吉林省2026年省级总河长总林长会议召开 忠实践行习近平生态文明思想 坚定不移守护白山松水美丽家园 黄强主持并讲话 胡玉亭出席",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261214_3694875.html",
+      "date": "2026-12-14",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "长春开展大冬会筹办现场推演会",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261214_3533632.html",
+      "date": "2026-12-14",
+      "source": "ccwh",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "以雪为令清积雪 护航大冬暖民心",
+      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202612/t20261214_3534339.html",
+      "date": "2026-12-14",
+      "source": "nanguan",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
     },
     {
       "title": "精耕城市细节 擦亮文明底色——刘江、韩庆福以“四不两直”方...",
       "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202612/t20261214_3534202.html",
       "date": "2026-12-14",
       "source": "erdao",
-      "tags": [
-        "文旅"
-      ],
+      "tags": [],
       "source_name": "动燃二道",
       "source_type": "微信公众号",
       "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.14）丨长春大冬会测试赛举行 具身智能...",
+      "url": "https://mp.weixin.qq.com/s/XmMKj9t7cdM4hDbUh6Vwhg",
+      "date": "2026-12-14",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     },
     {
@@ -337,6 +999,30 @@
       "source": "ccwh",
       "tags": [
         "大冬会"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "《政府工作报告（协商稿）》协商会召开",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261213_3533501.html",
+      "date": "2026-12-13",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.13）丨社会各界群众悼念英烈 全国首部...",
+      "url": "https://mp.weixin.qq.com/s/muMbop-nIo1NbydleUw9JQ",
+      "date": "2026-12-13",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
       ],
       "source_name": "长春文旅",
       "source_type": "微信公众号",
@@ -357,6 +1043,105 @@
       "is_top": false
     },
     {
+      "title": "精准靶向普法 护航合规经营 支队开展旅行社导游委派流程专项普法活动",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261212_3533281.html",
+      "date": "2026-12-12",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.12）丨奋力推动吉林全面振兴和高质量发...",
+      "url": "https://mp.weixin.qq.com/s/r5pNB0Sd0GruNy8sylOyzQ",
+      "date": "2026-12-12",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "长春市纪委十四届七次全会召开 审议通过十四届市纪委向市第十五次...",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261211_3532425.html",
+      "date": "2026-12-11",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "《政府工作报告》征求意见会议召开",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261211_3532424.html",
+      "date": "2026-12-11",
+      "source": "ccwh",
+      "tags": [
+        "政策"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "吉林南下，冰雪研学产品“圈粉”四川！",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261211_3532423.html",
+      "date": "2026-12-11",
+      "source": "ccwh",
+      "tags": [
+        "冰雪"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "草根宣讲员走进二道区委理论学习中心组课堂",
+      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202612/t20261211_3532617.html",
+      "date": "2026-12-11",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "敬老餐桌暖民心 二道区长拖社区敬老餐厅试营业",
+      "url": "http://www.ccerdao.gov.cn/gzdt/jzdt1/202612/t20261211_3532627.html",
+      "date": "2026-12-11",
+      "source": "erdao",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.11）丨新质生产力培育成效显著 冰雪文...",
+      "url": "https://mp.weixin.qq.com/s/DU8-XHd9u5eUx391z2R4_w",
+      "date": "2026-12-11",
+      "source": "ccwh",
+      "tags": [
+        "冰雪",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "文旅系统多个集体入选第22届全国青年文明号",
       "url": "http://whhlyt.jl.gov.cn/stdt/202612/t20261210_9759889.html",
       "date": "2026-12-10",
@@ -370,12 +1155,158 @@
       "is_top": false
     },
     {
+      "title": "以雪为令！南关吹响清雪保畅集结号",
+      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202612/t20261210_3532445.html",
+      "date": "2026-12-10",
+      "source": "nanguan",
+      "tags": [],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.10）丨中医药文化赋能擦亮“吉字号” ...",
+      "url": "https://mp.weixin.qq.com/s/Gj1iICMeze7ldTGtoBg5bQ",
+      "date": "2026-12-10",
+      "source": "ccwh",
+      "tags": [
+        "文旅",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "吉林文旅南下，探索南北双向旅居新范式",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261209_3531836.html",
+      "date": "2026-12-09",
+      "source": "ccwh",
+      "tags": [
+        "文旅"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "宪法润民心 法治护盛会",
+      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202612/t20261209_3531835.html",
+      "date": "2026-12-09",
+      "source": "nanguan",
+      "tags": [],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "二道区举办纪念中国工农红军长征胜利90周年主题微宣讲大赛—...",
+      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202612/t20261209_3531919.html",
+      "date": "2026-12-09",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "二道区工商联：爱心慰问传暖意 同心聚力显担当",
+      "url": "http://www.ccerdao.gov.cn/gzdt/bmdt1/202612/t20261209_3531918.html",
+      "date": "2026-12-09",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.9）丨国际青年点赞吉林 “创业村”蝶变...",
+      "url": "https://mp.weixin.qq.com/s/BB-fApVuzlCG57JbjR_EJg",
+      "date": "2026-12-09",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "省政府新闻办举行“冰雪经济高质量发展”媒体见面会",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261208_3531374.html",
+      "date": "2026-12-08",
+      "source": "ccwh",
+      "tags": [
+        "冰雪",
+        "产业"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "胡玉亭实地督导长春大冬会筹办工作",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261208_3531133.html",
+      "date": "2026-12-08",
+      "source": "ccwh",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "南关区人社局与南关区法院开展劳动争议专项对接会商",
       "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202612/t20261208_3531405.html",
       "date": "2026-12-08",
       "source": "nanguan",
+      "tags": [],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "南关区执法局“闻雪而动 清雪保畅”",
+      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202612/t20261208_3531404.html",
+      "date": "2026-12-08",
+      "source": "nanguan",
+      "tags": [],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.8）丨中小学生迎来“雪假” 上调供热标...",
+      "url": "https://mp.weixin.qq.com/s/6jtYb4M8OR7gIiyWQR8HkQ",
+      "date": "2026-12-08",
+      "source": "ccwh",
       "tags": [
-        "文旅"
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "党建引领闻雪而动 南关区聚力清雪护民安",
+      "url": "https://mp.weixin.qq.com/s/vkYhW5V8CMORlbiBpNqgAA",
+      "date": "2026-12-08",
+      "source": "nanguan",
+      "tags": [
+        "公众号"
       ],
       "source_name": "南关发布",
       "source_type": "微信公众号",
@@ -387,12 +1318,35 @@
       "url": "http://whhlyt.jl.gov.cn/stdt/202612/t20261207_9757594.html",
       "date": "2026-12-07",
       "source": "youyou",
-      "tags": [
-        "文旅"
-      ],
+      "tags": [],
       "source_name": "悠游吉林",
       "source_type": "微信公众号",
       "source_home": "http://whhlyt.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "全国媒体都在看长春，咱长春人怎么接住这份目光？",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/tpxw/202612/t20261207_3530988.html",
+      "date": "2026-12-07",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "顾刚调研大冬会抵离服务保障工作",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261207_3530706.html",
+      "date": "2026-12-07",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "民生"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     },
     {
@@ -400,12 +1354,99 @@
       "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202612/t20261207_3531142.html",
       "date": "2026-12-07",
       "source": "nanguan",
-      "tags": [
-        "冰雪"
-      ],
+      "tags": [],
       "source_name": "南关发布",
       "source_type": "微信公众号",
       "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.7）丨多国达人为长春大冬会加油 国产冰...",
+      "url": "https://mp.weixin.qq.com/s/ilbwDaeyE53Yi3p064dNBw",
+      "date": "2026-12-07",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "“当好东道主 文明迎大冬”城市环境文明风貌提升工作动员部署会召开",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261206_3530679.html",
+      "date": "2026-12-06",
+      "source": "ccwh",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "精准送教赋能 护航大冬盛会——“e法清朗 护网春城”涉企网络侵权...",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261206_3530678.html",
+      "date": "2026-12-06",
+      "source": "ccwh",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "南关区残联举办持证残疾人基本状况调查 暨残疾人证动态核查工作培训班",
+      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202612/t20261206_3530745.html",
+      "date": "2026-12-06",
+      "source": "nanguan",
+      "tags": [],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.6）丨供热提质不提价 冰雪热度持续走高",
+      "url": "https://mp.weixin.qq.com/s/5zo5U8_a49BbQ-DBw1wYfQ",
+      "date": "2026-12-06",
+      "source": "ccwh",
+      "tags": [
+        "冰雪",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "黄强到长春国际航空博览城调研",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261205_3530661.html",
+      "date": "2026-12-05",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.5）丨绘就“人工智能+”十五五蓝图 志...",
+      "url": "https://mp.weixin.qq.com/s/_B71W19jatAKaicRjubk9w",
+      "date": "2026-12-05",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     },
     {
@@ -422,16 +1463,130 @@
       "is_top": false
     },
     {
-      "title": "南关区吉康之家开展年度康复之星、志愿者之星颁奖活动",
-      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202612/t20261203_3530300.html",
-      "date": "2026-12-03",
+      "title": "长春市文广旅局与工商银行长春分行签署战略合作协议 金融赋能文旅...",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261204_3530269.html",
+      "date": "2026-12-04",
+      "source": "ccwh",
+      "tags": [
+        "文旅",
+        "产业"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "宪法宣传进社区 民法典守护邻里情",
+      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202612/t20261204_3530747.html",
+      "date": "2026-12-04",
       "source": "nanguan",
       "tags": [
-        "文旅"
+        "民生"
       ],
       "source_name": "南关发布",
       "source_type": "微信公众号",
       "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "连茂君到二道区调研 干而论道 守正创新 以高质量党建引领高质...",
+      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202612/t20261204_3530563.html",
+      "date": "2026-12-04",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "奋进启新程·魅力新二道｜二道区四通社区：构建老年友好社区 ...",
+      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202612/t20261204_3530576.html",
+      "date": "2026-12-04",
+      "source": "erdao",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "以学赋能 凝“新”聚力 二道区举办2026年新兴领域党组织书记...",
+      "url": "http://www.ccerdao.gov.cn/gzdt/bmdt1/202612/t20261204_3530586.html",
+      "date": "2026-12-04",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "二道区长江村：技能助增收，关怀暖民心",
+      "url": "http://www.ccerdao.gov.cn/gzdt/jzdt1/202612/t20261204_3530578.html",
+      "date": "2026-12-04",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.4）丨长春大冬会氛围持续升腾 农产品从...",
+      "url": "https://mp.weixin.qq.com/s/5dFH__5J6dcDlsvX0YPfRg",
+      "date": "2026-12-04",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "长春吉林两市共同召开大冬会冲刺阶段推进会",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261203_3530192.html",
+      "date": "2026-12-03",
+      "source": "ccwh",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "南关区吉康之家开展年度康复之星、志愿者之星颁奖活动",
+      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202612/t20261203_3530300.html",
+      "date": "2026-12-03",
+      "source": "nanguan",
+      "tags": [],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.3）丨冰雪假期正式开启 非遗项目亮相世...",
+      "url": "https://mp.weixin.qq.com/s/VHavSnHHskV_0p9HhwdUkg",
+      "date": "2026-12-03",
+      "source": "ccwh",
+      "tags": [
+        "冰雪",
+        "文旅",
+        "产业",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     },
     {
@@ -450,13 +1605,61 @@
       "is_top": false
     },
     {
+      "title": "这是雪假，也是日常",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261202_3529413.html",
+      "date": "2026-12-02",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.2）丨全力护航长春大冬会 “智暖小屋”...",
+      "url": "https://mp.weixin.qq.com/s/l3Ui88oJq__1COC4ozaAwQ",
+      "date": "2026-12-02",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "胡玉亭专题研究自然保护地整合优化工作",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261201_3529037.html",
+      "date": "2026-12-01",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.1）丨全球单体最大碳纤维制品基地落户 ...",
+      "url": "https://mp.weixin.qq.com/s/Pl3wcaRny6bXz1cPDIS01w",
+      "date": "2026-12-01",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "吉林省2026—2027新雪季开板暨第32届吉林雾凇冰雪节开幕式举行",
       "url": "http://whhlyt.jl.gov.cn/stdt/202611/t20261130_9753039.html",
       "date": "2026-11-30",
       "source": "youyou",
       "tags": [
-        "冰雪",
-        "文旅"
+        "冰雪"
       ],
       "source_name": "悠游吉林",
       "source_type": "微信公众号",
@@ -464,16 +1667,157 @@
       "is_top": false
     },
     {
-      "title": "鸿城街道组织开展“烟火入邻里 惠民进家门”便民惠民集市活动",
-      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261130_3529374.html",
+      "title": "中共长春市委十四届十二次全体会议召开",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261130_3528647.html",
+      "date": "2026-11-30",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "供热服务进社区 温馨提示暖人心",
+      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261130_3529373.html",
       "date": "2026-11-30",
       "source": "nanguan",
       "tags": [
-        "文旅"
+        "民生"
       ],
       "source_name": "南关发布",
       "source_type": "微信公众号",
       "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "鸿城街道组织开展“烟火入邻里 惠民进家门”便民惠民集市活动",
+      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261130_3529374.html",
+      "date": "2026-11-30",
+      "source": "nanguan",
+      "tags": [],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "志愿红点亮街巷 暖服务喜迎大冬",
+      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261130_3529369.html",
+      "date": "2026-11-30",
+      "source": "nanguan",
+      "tags": [
+        "大冬会",
+        "民生"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "联合消防力量 筑牢安全防火墙",
+      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261130_3529371.html",
+      "date": "2026-11-30",
+      "source": "nanguan",
+      "tags": [],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.11.30）丨夯实国家粮食安全根基 光电装备...",
+      "url": "https://mp.weixin.qq.com/s/TdlV9W-q7JeyyBgjCESqyA",
+      "date": "2026-11-30",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "《吉林日报》：合璧成势 向南而兴——写在长春市南关区第二十届人民代表...",
+      "url": "https://mp.weixin.qq.com/s/_k8TJsFf0ZvLDfS-E-OQJA",
+      "date": "2026-11-30",
+      "source": "nanguan",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "吉林省2026-2027新雪季开板暨第32届吉林雾凇冰雪节开幕式举行",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261129_3528621.html",
+      "date": "2026-11-29",
+      "source": "ccwh",
+      "tags": [
+        "冰雪"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "连茂君到莲花山生态旅游度假区调研",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261129_3528620.html",
+      "date": "2026-11-29",
+      "source": "ccwh",
+      "tags": [
+        "文旅"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "全省开板！国风滑雪+西游NPC引爆新雪季",
+      "url": "https://mp.weixin.qq.com/s/WHUc96b9Df7rD-gs_DMRvQ",
+      "date": "2026-11-29",
+      "source": "ccwh",
+      "tags": [
+        "冰雪",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.11.29）丨新雪季启幕冰雪旅游持续升温 长...",
+      "url": "https://mp.weixin.qq.com/s/aJy44tF_KkCSFAP2_FNHxw",
+      "date": "2026-11-29",
+      "source": "ccwh",
+      "tags": [
+        "冰雪",
+        "文旅",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "连茂君顾刚会见中国旅游集团党委书记董事长石岱一行",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261128_3528594.html",
+      "date": "2026-11-28",
+      "source": "ccwh",
+      "tags": [
+        "文旅"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     },
     {
@@ -492,6 +1836,17 @@
       "is_top": false
     },
     {
+      "title": "省十四届人大常委会第二十六次会议闭幕",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261127_3528171.html",
+      "date": "2026-11-27",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "南关区扎实推进架空线缆整治 全力保障大冬会市容环境",
       "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202611/t20261127_3528661.html",
       "date": "2026-11-27",
@@ -505,17 +1860,169 @@
       "is_top": false
     },
     {
-      "title": "明珠街道开展金融教育宣传周主题活动",
-      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261126_3528666.html",
-      "date": "2026-11-26",
+      "title": "区文旅局扎实开展安全生产“百日攻坚”综合检查",
+      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202611/t20261127_3528947.html",
+      "date": "2026-11-27",
       "source": "nanguan",
       "tags": [
-        "文旅",
+        "文旅"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "南关区执法局扎实推进大冬会城市环境“百日攻坚”行动",
+      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202611/t20261127_3528655.html",
+      "date": "2026-11-27",
+      "source": "nanguan",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "锚定目标聚合力 实干笃行提质效——南关区执法局大冬会城市环境“百日攻...",
+      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202611/t20261127_3528662.html",
+      "date": "2026-11-27",
+      "source": "nanguan",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "南关区执法局从严从实推进秋菜撤市收尾管控工作",
+      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202611/t20261127_3528658.html",
+      "date": "2026-11-27",
+      "source": "nanguan",
+      "tags": [],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "守护养老安全线 政策宣讲暖民心",
+      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261127_3528664.html",
+      "date": "2026-11-27",
+      "source": "nanguan",
+      "tags": [
+        "政策",
         "民生"
       ],
       "source_name": "南关发布",
       "source_type": "微信公众号",
       "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "四时俱好，春城有约！长春，向世界发出邀请！",
+      "url": "https://mp.weixin.qq.com/s/o2W69PC4eSS6uEczL-p0cw",
+      "date": "2026-11-27",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.11.27）丨长春大冬会启动“千城万屏”联动...",
+      "url": "https://mp.weixin.qq.com/s/1tRcs5GlJFFcceIASABaSg",
+      "date": "2026-11-27",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "连茂君到绿园区调研",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261126_3527760.html",
+      "date": "2026-11-26",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "百余名执法骨干集中参训 为长春大冬会守好文旅市场关口",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261126_3527759.html",
+      "date": "2026-11-26",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "文旅"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "明珠街道开展金融教育宣传周主题活动",
+      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261126_3528666.html",
+      "date": "2026-11-26",
+      "source": "nanguan",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "乘势而上开新局 履职尽责谱华章——长春市二道区第二十届人民...",
+      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202611/t20261126_3528110.html",
+      "date": "2026-11-26",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "二道区新泰社区：园社联动暖童心 亲子相伴乐融融",
+      "url": "http://www.ccerdao.gov.cn/gzdt/jzdt1/202611/t20261126_3528116.html",
+      "date": "2026-11-26",
+      "source": "erdao",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.11.26）丨新能源持续拉长价值链条 “大图...",
+      "url": "https://mp.weixin.qq.com/s/ene9moeDz0Jgi8Lg48cnng",
+      "date": "2026-11-26",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     },
     {
@@ -530,6 +2037,113 @@
       "source_name": "悠游吉林",
       "source_type": "微信公众号",
       "source_home": "http://whhlyt.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "顾刚围绕服务业开展调研并召开专题调度会议",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261125_3527692.html",
+      "date": "2026-11-25",
+      "source": "ccwh",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "连茂君到朝阳区调研",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261125_3527445.html",
+      "date": "2026-11-25",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "连茂君到吉林大学调研",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261125_3527444.html",
+      "date": "2026-11-25",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.11.25）丨“小冰凌”赴青春之约 《吉林省...",
+      "url": "https://mp.weixin.qq.com/s/coBeqBCPHs65kSzvbqD93A",
+      "date": "2026-11-25",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "一图读懂 | 2026年南关区政府工作报告",
+      "url": "https://mp.weixin.qq.com/s/_xsV8IWL79iClz3Mr0nG2Q",
+      "date": "2026-11-25",
+      "source": "nanguan",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "连茂君顾刚到中国一汽调研",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261124_3527186.html",
+      "date": "2026-11-24",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "持之以恒答好全面从严治党基层考卷 ——访二道区委书记刘江",
+      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202611/t20261124_3527360.html",
+      "date": "2026-11-24",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "青春铸魂 实干赋能 二道区2026年度“青马工程”暨基层团干部...",
+      "url": "http://www.ccerdao.gov.cn/gzdt/bmdt1/202611/t20261124_3527350.html",
+      "date": "2026-11-24",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.11.24）丨新能源和可再生能源发电量占比过...",
+      "url": "https://mp.weixin.qq.com/s/1W9wjU1FRCimO6wOW6BuKA",
+      "date": "2026-11-24",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     },
     {
@@ -560,6 +2174,57 @@
       "is_top": false
     },
     {
+      "title": "冰凌破土，青年先行",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/tpxw/202611/t20261123_3527112.html",
+      "date": "2026-11-23",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "连茂君调研大冬会筹备工作",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261123_3526856.html",
+      "date": "2026-11-23",
+      "source": "ccwh",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "连茂君等市领导观摩2027长春大冬会志愿者风采展示活动 为志愿者加...",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261123_3526855.html",
+      "date": "2026-11-23",
+      "source": "ccwh",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.11.23）丨长春大冬会志愿者展风采 松花江...",
+      "url": "https://mp.weixin.qq.com/s/697ylJL_TADo1zUEZnXDMw",
+      "date": "2026-11-23",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "大冬会10天，长春却为你准备了整个冬天",
       "url": "http://wglj.changchun.gov.cn/sy_44789/tpxw/202611/t20261122_3526819.html",
       "date": "2026-11-22",
@@ -573,194 +2238,29 @@
       "is_top": false
     },
     {
-      "title": "富裕街道环城社区开展“立冬启新凉 悦暖邻里间”暖心慰问活动",
-      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261120_3528657.html",
-      "date": "2026-11-20",
-      "source": "nanguan",
+      "title": "连茂君主持召开市委常委会扩大会议",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261122_3526813.html",
+      "date": "2026-11-22",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.11.22）丨打造冬季文旅消费新场景新业态 ...",
+      "url": "https://mp.weixin.qq.com/s/lE8kCF985h3AFasQXsLuPw",
+      "date": "2026-11-22",
+      "source": "ccwh",
       "tags": [
         "文旅",
-        "民生"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "九三学社二道区委员会开展企业合规专题法治讲座",
-      "url": "http://www.ccerdao.gov.cn/gzdt/bmdt1/202611/t20261120_3526736.html",
-      "date": "2026-11-20",
-      "source": "erdao",
-      "tags": [
-        "文旅",
-        "产业"
-      ],
-      "source_name": "动燃二道",
-      "source_type": "微信公众号",
-      "source_home": "http://www.ccerdao.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "文脉永续、山水赋能、冰雪领跑——我省“十五五”文旅新蓝图出炉",
-      "url": "http://whhlyt.jl.gov.cn/stdt/202611/t20261119_9746630.html",
-      "date": "2026-11-19",
-      "source": "youyou",
-      "tags": [
-        "冰雪",
-        "文旅"
-      ],
-      "source_name": "悠游吉林",
-      "source_type": "微信公众号",
-      "source_home": "http://whhlyt.jl.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "吉林：让文化遗产真正融入现代生活",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/tpxw/202611/t20261119_3526274.html",
-      "date": "2026-11-19",
-      "source": "ccwh",
-      "tags": [
-        "文旅"
+        "产业",
+        "公众号"
       ],
       "source_name": "长春文旅",
       "source_type": "微信公众号",
       "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "深耕民生微实事 落地治理大担当 二道区把暖意送到群众心坎上",
-      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202611/t20261117_3525895.html",
-      "date": "2026-11-17",
-      "source": "erdao",
-      "tags": [
-        "民生"
-      ],
-      "source_name": "动燃二道",
-      "source_type": "微信公众号",
-      "source_home": "http://www.ccerdao.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "奏响冰雪华章 赋能文旅新篇 《冰雪之光》交响音乐会精彩上演",
-      "url": "http://whhlyt.jl.gov.cn/stdt/202611/t20261116_9744484.html",
-      "date": "2026-11-16",
-      "source": "youyou",
-      "tags": [
-        "冰雪",
-        "文旅"
-      ],
-      "source_name": "悠游吉林",
-      "source_type": "微信公众号",
-      "source_home": "http://whhlyt.jl.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "关于对第二批“中医药+文旅”试点场景名单的公示",
-      "url": "http://whhlyt.jl.gov.cn/zwgk/xxgs/202611/t20261116_9744516.html",
-      "date": "2026-11-16",
-      "source": "jlwh",
-      "tags": [
-        "文旅",
-        "政策"
-      ],
-      "source_name": "吉林省文旅",
-      "source_type": "政府网站",
-      "source_home": "http://whhlyt.jl.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "澎湃解读何谓“长春”：冰雪冷资源活出幸福热生活",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/tpxw/202611/t20261115_3525379.html",
-      "date": "2026-11-15",
-      "source": "ccwh",
-      "tags": [
-        "冰雪",
-        "政策"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "冰雪之约 健康同行——南关区织密大冬会公共卫生防护网",
-      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202611/t20261113_3525417.html",
-      "date": "2026-11-13",
-      "source": "nanguan",
-      "tags": [
-        "大冬会",
-        "冰雪"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "奋进启新程·魅力新二道 赋能经济主战场练好实干基本功——二...",
-      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202611/t20261113_3525332.html",
-      "date": "2026-11-13",
-      "source": "erdao",
-      "tags": [
-        "产业"
-      ],
-      "source_name": "动燃二道",
-      "source_type": "微信公众号",
-      "source_home": "http://www.ccerdao.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "“冰雪IP：开启长春对外新窗口”2027长春大冬会市场开发主题新闻...",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/tpxw/202611/t20261112_3524917.html",
-      "date": "2026-11-12",
-      "source": "ccwh",
-      "tags": [
-        "大冬会",
-        "冰雪"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "志愿聚力齐行动 洁净楼道迎大冬会",
-      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261110_3524691.html",
-      "date": "2026-11-10",
-      "source": "nanguan",
-      "tags": [
-        "大冬会"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "千年国风 万象长春，长春大冬冰雪季 来了！",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/tpxw/202611/t20261110_3524390.html",
-      "date": "2026-11-10",
-      "source": "ccwh",
-      "tags": [
-        "大冬会",
-        "冰雪"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "数智赋能促发展 研思并行共提升——吉林省中青年骨干校（园）长研修项...",
-      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202611/t20261109_3524332.html",
-      "date": "2026-11-09",
-      "source": "nanguan",
-      "tags": [
-        "文旅"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
       "is_top": false
     }
   ]
