@@ -1,0 +1,176 @@
+{
+  "timezone": "Asia/Shanghai",
+  "max_days": 45,
+  "max_items_per_source": 50,
+  "max_total": 300,
+  "sources": [
+    {
+      "id": "jlfabu",
+      "name": "吉林发布",
+      "type": "微信公众号",
+      "note": "官网同步",
+      "home": "http://www.jl.gov.cn/",
+      "list_urls": [
+        "http://www.jl.gov.cn/szyw/jlyw/"
+      ],
+      "include": [
+        "/szyw/jlyw/tp/",
+        "/szyw/jlyw/sp/"
+      ],
+      "keywords": [
+        "文旅", "旅游", "文化", "冰雪", "大冬会", "消费", "招商", "项目",
+        "产业", "经济", "政策", "开放", "合作", "会议", "调研", "民生", "发布"
+      ],
+      "exclude_keywords": [
+        "招聘", "公示", "处罚", "执法", "招标", "采购", "中标", "任免",
+        "纪委", "巡视", "审计", "统计", "年度报表"
+      ],
+      "top_weight": 1.1,
+      "max_items": 50
+    },
+    {
+      "id": "jlgov",
+      "name": "吉林省政府网",
+      "type": "政府网站",
+      "note": "政务公开",
+      "home": "http://www.jl.gov.cn/",
+      "list_urls": [
+        "http://www.jl.gov.cn/szyw/zwlb/"
+      ],
+      "include": [
+        "/yaowen/",
+        "/szyw/zwlb/"
+      ],
+      "keywords": [
+        "文旅", "旅游", "文化", "冰雪", "大冬会", "消费", "招商", "项目",
+        "产业", "经济", "政策", "开放", "合作", "会议", "调研", "民生", "发布"
+      ],
+      "exclude_keywords": [
+        "招聘", "公示", "处罚", "执法", "招标", "采购", "中标", "任免",
+        "纪委", "巡视", "审计", "统计", "年度报表"
+      ],
+      "top_weight": 1.0,
+      "max_items": 50
+    },
+    {
+      "id": "youyou",
+      "name": "悠游吉林",
+      "type": "微信公众号",
+      "note": "官网同步",
+      "home": "http://whhlyt.jl.gov.cn/",
+      "list_urls": [
+        "http://whhlyt.jl.gov.cn/stdt/"
+      ],
+      "include": [
+        "/stdt/"
+      ],
+      "keywords": [],
+      "exclude_keywords": [],
+      "top_weight": 1.2,
+      "max_items": 50
+    },
+    {
+      "id": "jlwh",
+      "name": "吉林省文旅",
+      "type": "政府网站",
+      "note": "通知公告",
+      "home": "http://whhlyt.jl.gov.cn/",
+      "list_urls": [
+        "http://whhlyt.jl.gov.cn/zwgk/xxgs/"
+      ],
+      "include": [
+        "/zwgk/xxgs/"
+      ],
+      "keywords": [],
+      "exclude_keywords": [],
+      "top_weight": 0.7,
+      "max_items": 40
+    },
+    {
+      "id": "ccwh",
+      "name": "长春文旅",
+      "type": "微信公众号",
+      "note": "官网同步",
+      "home": "http://wglj.changchun.gov.cn/",
+      "list_urls": [
+        "http://wglj.changchun.gov.cn/sy_44789/tpxw/",
+        "http://wglj.changchun.gov.cn/sy_44789/bmdt/"
+      ],
+      "include": [
+        "/sy_44789/tpxw/",
+        "/sy_44789/bmdt/"
+      ],
+      "keywords": [
+        "文旅", "旅游", "文化", "冰雪", "大冬会", "景区", "消费", "活动",
+        "开幕", "启动", "签约", "合作", "产业", "项目", "经济", "演出",
+        "非遗", "博物馆", "节", "展", "赛事"
+      ],
+      "exclude_keywords": [
+        "招聘", "公示", "处罚", "执法", "招标", "采购", "中标", "任免",
+        "巡视", "审计", "统计", "年度报表"
+      ],
+      "top_weight": 1.1,
+      "max_items": 40
+    },
+    {
+      "id": "nanguan",
+      "name": "南关发布",
+      "type": "微信公众号",
+      "note": "官网同步",
+      "home": "http://www.nanguan.gov.cn/",
+      "list_urls": [
+        "http://www.nanguan.gov.cn/ywdt/zwdt/zfjs/",
+        "http://www.nanguan.gov.cn/ywdt/bmdt/",
+        "http://www.nanguan.gov.cn/ywdt/jxdt/",
+        "http://www.nanguan.gov.cn/ywdt/dmtzl/"
+      ],
+      "include": [
+        "/ywdt/zwdt/zfjs/",
+        "/ywdt/bmdt/",
+        "/ywdt/jxdt/",
+        "/ywdt/dmtzl/"
+      ],
+      "keywords": [
+        "文旅", "旅游", "文化", "冰雪", "大冬会", "景区", "消费", "招商",
+        "项目", "产业", "活动", "开幕", "启动", "签约", "合作", "开放",
+        "赛事", "演出", "非遗", "博物馆", "节", "展", "经济", "民生"
+      ],
+      "exclude_keywords": [
+        "招聘", "补贴", "公示", "处罚", "执法", "名单", "安全", "消防",
+        "天气", "交通管制", "停水", "停电", "招标", "采购", "中标",
+        "任免", "人大", "政协", "纪委", "巡视", "审计", "统计", "年度报表"
+      ],
+      "top_weight": 1.0,
+      "max_items": 40
+    },
+    {
+      "id": "erdao",
+      "name": "动燃二道",
+      "type": "微信公众号",
+      "note": "官网同步",
+      "home": "http://www.ccerdao.gov.cn/",
+      "list_urls": [
+        "http://www.ccerdao.gov.cn/gzdt/zwdt/",
+        "http://www.ccerdao.gov.cn/gzdt/bmdt1/",
+        "http://www.ccerdao.gov.cn/gzdt/jzdt1/"
+      ],
+      "include": [
+        "/gzdt/zwdt/",
+        "/gzdt/bmdt1/",
+        "/gzdt/jzdt1/"
+      ],
+      "keywords": [
+        "文旅", "旅游", "文化", "冰雪", "大冬会", "景区", "消费", "招商",
+        "项目", "产业", "活动", "开幕", "启动", "签约", "合作", "开放",
+        "赛事", "演出", "非遗", "博物馆", "节", "展", "经济", "民生"
+      ],
+      "exclude_keywords": [
+        "招聘", "补贴", "公示", "处罚", "执法", "名单", "安全", "消防",
+        "天气", "交通管制", "停水", "停电", "招标", "采购", "中标",
+        "任免", "人大", "政协", "纪委", "巡视", "审计", "统计", "年度报表"
+      ],
+      "top_weight": 1.0,
+      "max_items": 40
+    }
+  ]
+}
