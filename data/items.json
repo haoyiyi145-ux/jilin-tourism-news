@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T15:29+08:00",
+  "updated_at": "2026-12-22T23:40+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 176,
-  "today_count": 10,
+  "total": 177,
+  "today_count": 11,
   "sources": [
     {
       "id": "jlfabu",
@@ -175,6 +175,20 @@
       "source_name": "动燃二道",
       "source_type": "微信公众号",
       "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "胡玉亭专题研究2027年财政预算工作 深化零基预算改革 提升资金使用绩效 更好惠民生促消费增动能守底线",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261222_3697063.html",
+      "date": "2026-12-22",
+      "source": "jlfabu",
+      "tags": [
+        "产业",
+        "民生"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
       "is_top": false
     },
     {
