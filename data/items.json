@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T16:46+08:00",
+  "updated_at": "2026-12-24T00:38+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 183,
-  "today_count": 8,
+  "total": 178,
+  "today_count": 0,
   "sources": [
     {
       "id": "jlfabu",
@@ -146,6 +146,19 @@
       "tags": [],
       "source_name": "吉林省政府网",
       "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "胡玉亭到长春市调研重点企业 更好发挥重点企业引领带动作用 推动经济持续向新向优向好发展",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261223_3697344.html",
+      "date": "2026-12-23",
+      "source": "jlfabu",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
       "source_home": "http://www.jl.gov.cn/",
       "is_top": false
     },
@@ -2261,84 +2274,6 @@
       "date": "2026-11-24",
       "source": "ccwh",
       "tags": [
-        "公众号"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "第七届长三角文博会收官 文化吉林收获多方关注",
-      "url": "http://whhlyt.jl.gov.cn/stdt/202611/t20261123_9748379.html",
-      "date": "2026-11-23",
-      "source": "youyou",
-      "tags": [
-        "文旅"
-      ],
-      "source_name": "悠游吉林",
-      "source_type": "微信公众号",
-      "source_home": "http://whhlyt.jl.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "关于2026年度拟评定4A级旅游景区省级旅游度假区、省级旅游休闲街区吉林省工业旅游基地名单的公示",
-      "url": "http://whhlyt.jl.gov.cn/zwgk/xxgs/202611/t20261123_9748875.html",
-      "date": "2026-11-23",
-      "source": "jlwh",
-      "tags": [
-        "文旅",
-        "政策"
-      ],
-      "source_name": "吉林省文旅",
-      "source_type": "政府网站",
-      "source_home": "http://whhlyt.jl.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "冰凌破土，青年先行",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/tpxw/202611/t20261123_3527112.html",
-      "date": "2026-11-23",
-      "source": "ccwh",
-      "tags": [],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "连茂君调研大冬会筹备工作",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261123_3526856.html",
-      "date": "2026-11-23",
-      "source": "ccwh",
-      "tags": [
-        "大冬会"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "连茂君等市领导观摩2027长春大冬会志愿者风采展示活动 为志愿者加...",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261123_3526855.html",
-      "date": "2026-11-23",
-      "source": "ccwh",
-      "tags": [
-        "大冬会"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "央媒眼中的吉林（2026.11.23）丨长春大冬会志愿者展风采 松花江...",
-      "url": "https://mp.weixin.qq.com/s/697ylJL_TADo1zUEZnXDMw",
-      "date": "2026-11-23",
-      "source": "ccwh",
-      "tags": [
-        "大冬会",
         "公众号"
       ],
       "source_name": "长春文旅",
