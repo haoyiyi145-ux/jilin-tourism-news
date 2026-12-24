@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T14:03+08:00",
+  "updated_at": "2026-12-24T21:52+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 187,
-  "today_count": 8,
+  "total": 189,
+  "today_count": 10,
   "sources": [
     {
       "id": "jlfabu",
@@ -93,6 +93,20 @@
       "is_top": true
     },
     {
+      "title": "胡玉亭专题研究服务企业机制设计方案 加快服务企业机制系统重塑 充分调动企业发展内生动力",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261224_3697688.html",
+      "date": "2026-12-24",
+      "source": "jlfabu",
+      "tags": [
+        "产业",
+        "民生"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": true
+    },
+    {
       "title": "天华成此景 山水阔通途——2026年全省交通运输工作盘点",
       "url": "http://www.jl.gov.cn/yaowen/202612/t20261224_3697378.html",
       "date": "2026-12-24",
@@ -156,17 +170,15 @@
       "is_top": false
     },
     {
-      "title": "辉南县四方顶景区冬日盛景",
-      "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261223_3697088.html",
-      "date": "2026-12-23",
-      "source": "jlfabu",
-      "tags": [
-        "文旅"
-      ],
-      "source_name": "吉林发布",
+      "title": "党支部架起暖心桥 情系“车轮上的家庭”",
+      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202612/t20261224_3538677.html",
+      "date": "2026-12-24",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
       "source_type": "微信公众号",
-      "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
     },
     {
       "title": "全安街道召开消防安全工作动员会",
@@ -180,6 +192,19 @@
       "source_type": "微信公众号",
       "source_home": "http://www.nanguan.gov.cn/",
       "is_top": true
+    },
+    {
+      "title": "辉南县四方顶景区冬日盛景",
+      "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261223_3697088.html",
+      "date": "2026-12-23",
+      "source": "jlfabu",
+      "tags": [
+        "文旅"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
     },
     {
       "title": "我省实现连续46年 无重大森林火灾",
