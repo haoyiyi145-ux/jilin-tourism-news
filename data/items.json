@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T11:15+08:00",
+  "updated_at": "2026-12-24T14:03+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 186,
-  "today_count": 7,
+  "total": 187,
+  "today_count": 8,
   "sources": [
     {
       "id": "jlfabu",
@@ -77,6 +77,19 @@
       "source_name": "长春文旅",
       "source_type": "微信公众号",
       "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "二道区：破解社区治理难题 探索党建新路径",
+      "url": "http://www.ccerdao.gov.cn/gzdt/jzdt1/202612/t20261224_3538663.html",
+      "date": "2026-12-24",
+      "source": "erdao",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
       "is_top": true
     },
     {
@@ -272,7 +285,7 @@
       "source_name": "动燃二道",
       "source_type": "微信公众号",
       "source_home": "http://www.ccerdao.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "松原：大湖起网年年有鱼 满城冰雪岁岁欢歌",
