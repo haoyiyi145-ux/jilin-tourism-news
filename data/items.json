@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T21:52+08:00",
+  "updated_at": "2026-12-25T03:59+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 189,
-  "today_count": 10,
+  "total": 185,
+  "today_count": 0,
   "sources": [
     {
       "id": "jlfabu",
@@ -2372,52 +2372,6 @@
       "source_name": "南关发布",
       "source_type": "微信公众号",
       "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "连茂君顾刚到中国一汽调研",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261124_3527186.html",
-      "date": "2026-11-24",
-      "source": "ccwh",
-      "tags": [],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "持之以恒答好全面从严治党基层考卷 ——访二道区委书记刘江",
-      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202611/t20261124_3527360.html",
-      "date": "2026-11-24",
-      "source": "erdao",
-      "tags": [],
-      "source_name": "动燃二道",
-      "source_type": "微信公众号",
-      "source_home": "http://www.ccerdao.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "青春铸魂 实干赋能 二道区2026年度“青马工程”暨基层团干部...",
-      "url": "http://www.ccerdao.gov.cn/gzdt/bmdt1/202611/t20261124_3527350.html",
-      "date": "2026-11-24",
-      "source": "erdao",
-      "tags": [],
-      "source_name": "动燃二道",
-      "source_type": "微信公众号",
-      "source_home": "http://www.ccerdao.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "央媒眼中的吉林（2026.11.24）丨新能源和可再生能源发电量占比过...",
-      "url": "https://mp.weixin.qq.com/s/1W9wjU1FRCimO6wOW6BuKA",
-      "date": "2026-11-24",
-      "source": "ccwh",
-      "tags": [
-        "公众号"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     }
   ]
