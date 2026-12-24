@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T00:38+08:00",
+  "updated_at": "2026-12-24T11:15+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 178,
-  "today_count": 0,
+  "total": 186,
+  "today_count": 7,
   "sources": [
     {
       "id": "jlfabu",
@@ -56,6 +56,93 @@
   ],
   "items": [
     {
+      "title": "吉林医保：协议“瘦身” 监管提质",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261224_3697386.html",
+      "date": "2026-12-24",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "胡玉亭到长春市调研重点企业",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261224_3538420.html",
+      "date": "2026-12-24",
+      "source": "ccwh",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "天华成此景 山水阔通途——2026年全省交通运输工作盘点",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261224_3697378.html",
+      "date": "2026-12-24",
+      "source": "jlgov",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "全省市场监管部门深化整治涉企执法领域突出问题——温情守护营商沃土",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261224_3697376.html",
+      "date": "2026-12-24",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "民生千钧 秤在民心——延边州2026年30项民生实事落地观察",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261224_3697384.html",
+      "date": "2026-12-24",
+      "source": "jlgov",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "为赛事护航 为出行守护 长春公安多举措筑牢大冬会期间出行防线",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261224_3697382.html",
+      "date": "2026-12-24",
+      "source": "jlgov",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "长春市宽城区：社区里的新变化",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261224_3697380.html",
+      "date": "2026-12-24",
+      "source": "jlgov",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "辉南县四方顶景区冬日盛景",
       "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261223_3697088.html",
       "date": "2026-12-23",
@@ -66,28 +153,6 @@
       "source_name": "吉林发布",
       "source_type": "微信公众号",
       "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
-    },
-    {
-      "title": "我省实现连续46年 无重大森林火灾",
-      "url": "http://www.jl.gov.cn/yaowen/202612/t20261223_3697080.html",
-      "date": "2026-12-23",
-      "source": "jlgov",
-      "tags": [],
-      "source_name": "吉林省政府网",
-      "source_type": "政府网站",
-      "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
-    },
-    {
-      "title": "连茂君主持召开市委理论学习中心组集体学习会",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261223_3538059.html",
-      "date": "2026-12-23",
-      "source": "ccwh",
-      "tags": [],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": true
     },
     {
@@ -102,6 +167,28 @@
       "source_type": "微信公众号",
       "source_home": "http://www.nanguan.gov.cn/",
       "is_top": true
+    },
+    {
+      "title": "我省实现连续46年 无重大森林火灾",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261223_3697080.html",
+      "date": "2026-12-23",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "连茂君主持召开市委理论学习中心组集体学习会",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261223_3538059.html",
+      "date": "2026-12-23",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
     },
     {
       "title": "算清“明白账” 守好“钱袋子”——白山市深化整治农村集体“三资”管理突出问题侧记",
@@ -160,6 +247,20 @@
       "source_name": "吉林发布",
       "source_type": "微信公众号",
       "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.23）丨加力发展光电信息产业 盛装迎接...",
+      "url": "https://mp.weixin.qq.com/s/XK2cdiVrzEyHdpCGkNJxyA",
+      "date": "2026-12-23",
+      "source": "ccwh",
+      "tags": [
+        "产业",
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     },
     {
