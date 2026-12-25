@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T13:59+08:00",
+  "updated_at": "2026-12-25T21:46+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 198,
-  "today_count": 12,
+  "total": 201,
+  "today_count": 15,
   "sources": [
     {
       "id": "jlfabu",
@@ -200,6 +200,42 @@
       "source_name": "吉林省政府网",
       "source_type": "政府网站",
       "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "东辽县金州乡：电商拓路 特色果蔬云端飘香",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261225_3697910.html",
+      "date": "2026-12-25",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "辽源市市场监督管理局：亮屏护餐 守住外卖里的烟火气",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261225_3697908.html",
+      "date": "2026-12-25",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "长春市冰雪经济高质量发展座谈会召开",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261225_3539318.html",
+      "date": "2026-12-25",
+      "source": "ccwh",
+      "tags": [
+        "冰雪",
+        "产业"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     },
     {
