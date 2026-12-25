@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T11:06+08:00",
+  "updated_at": "2026-12-25T13:59+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 195,
-  "today_count": 9,
+  "total": 198,
+  "today_count": 12,
   "sources": [
     {
       "id": "jlfabu",
@@ -93,6 +93,19 @@
       "is_top": true
     },
     {
+      "title": "胡玉亭到长春市调研重点企业",
+      "url": "http://www.jl.gov.cn/szyw/jlyw/sp/202612/t20261225_3697848.html",
+      "date": "2026-12-25",
+      "source": "jlfabu",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": true
+    },
+    {
       "title": "吉林产业换轨：新的增长逻辑是什么",
       "url": "http://www.jl.gov.cn/yaowen/202612/t20261225_3697696.html",
       "date": "2026-12-25",
@@ -168,6 +181,28 @@
       "is_top": false
     },
     {
+      "title": "胡玉亭专题研究2027年财政预算工作",
+      "url": "http://www.jl.gov.cn/szyw/jlyw/sp/202612/t20261225_3697843.html",
+      "date": "2026-12-25",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "大棚“冬日歌”",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261225_3697695.html",
+      "date": "2026-12-25",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "二道区：破解社区治理难题 探索党建新路径",
       "url": "http://www.ccerdao.gov.cn/gzdt/jzdt1/202612/t20261224_3538663.html",
       "date": "2026-12-24",
@@ -192,7 +227,7 @@
       "source_name": "吉林发布",
       "source_type": "微信公众号",
       "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "吉林医保：协议“瘦身” 监管提质",
