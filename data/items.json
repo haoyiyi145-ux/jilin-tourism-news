@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T21:46+08:00",
+  "updated_at": "2026-12-26T03:50+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 201,
-  "today_count": 15,
+  "total": 196,
+  "today_count": 1,
   "sources": [
     {
       "id": "jlfabu",
@@ -56,6 +56,17 @@
   ],
   "items": [
     {
+      "title": "黄强到吉网传媒调研并出席吉林省新闻界座谈会 始终把人民放在心中最高位置 用群众喜闻乐见方式讲好吉林故事",
+      "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261226_3697982.html",
+      "date": "2026-12-26",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": true
+    },
+    {
       "title": "护航长春大冬会！吉林省十项出入境措施发布",
       "url": "http://www.jl.gov.cn/yaowen/202612/t20261225_3697697.html",
       "date": "2026-12-25",
@@ -103,7 +114,7 @@
       "source_name": "吉林发布",
       "source_type": "微信公众号",
       "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "吉林产业换轨：新的增长逻辑是什么",
@@ -2494,81 +2505,6 @@
       "source_name": "长春文旅",
       "source_type": "微信公众号",
       "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "吉林加快建设文化、旅游、冰雪强省",
-      "url": "http://whhlyt.jl.gov.cn/stdt/202611/t20261125_9749898.html",
-      "date": "2026-11-25",
-      "source": "youyou",
-      "tags": [
-        "冰雪",
-        "文旅"
-      ],
-      "source_name": "悠游吉林",
-      "source_type": "微信公众号",
-      "source_home": "http://whhlyt.jl.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "顾刚围绕服务业开展调研并召开专题调度会议",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261125_3527692.html",
-      "date": "2026-11-25",
-      "source": "ccwh",
-      "tags": [
-        "民生"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "连茂君到朝阳区调研",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261125_3527445.html",
-      "date": "2026-11-25",
-      "source": "ccwh",
-      "tags": [],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "连茂君到吉林大学调研",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261125_3527444.html",
-      "date": "2026-11-25",
-      "source": "ccwh",
-      "tags": [],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "央媒眼中的吉林（2026.11.25）丨“小冰凌”赴青春之约 《吉林省...",
-      "url": "https://mp.weixin.qq.com/s/coBeqBCPHs65kSzvbqD93A",
-      "date": "2026-11-25",
-      "source": "ccwh",
-      "tags": [
-        "公众号"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "一图读懂 | 2026年南关区政府工作报告",
-      "url": "https://mp.weixin.qq.com/s/_xsV8IWL79iClz3Mr0nG2Q",
-      "date": "2026-11-25",
-      "source": "nanguan",
-      "tags": [
-        "公众号"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
       "is_top": false
     }
   ]
