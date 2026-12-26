@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T13:52+08:00",
+  "updated_at": "2026-12-26T21:02+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 201,
-  "today_count": 5,
+  "total": 202,
+  "today_count": 6,
   "sources": [
     {
       "id": "jlfabu",
@@ -117,6 +117,19 @@
       "tags": [],
       "source_name": "吉林省政府网",
       "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "中国天楹辽源风光储氢基产品一体化项目首批绿色甲醇交付启运 胡玉亭出席",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261226_3697998.html",
+      "date": "2026-12-26",
+      "source": "jlfabu",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
       "source_home": "http://www.jl.gov.cn/",
       "is_top": false
     },
