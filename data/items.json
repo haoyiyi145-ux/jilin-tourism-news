@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T21:02+08:00",
+  "updated_at": "2026-12-27T02:05+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 202,
-  "today_count": 6,
+  "total": 196,
+  "today_count": 0,
   "sources": [
     {
       "id": "jlfabu",
@@ -2506,81 +2506,6 @@
       "source": "ccwh",
       "tags": [
         "大冬会",
-        "公众号"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "连茂君到绿园区调研",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261126_3527760.html",
-      "date": "2026-11-26",
-      "source": "ccwh",
-      "tags": [],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "百余名执法骨干集中参训 为长春大冬会守好文旅市场关口",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261126_3527759.html",
-      "date": "2026-11-26",
-      "source": "ccwh",
-      "tags": [
-        "大冬会",
-        "文旅"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "明珠街道开展金融教育宣传周主题活动",
-      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261126_3528666.html",
-      "date": "2026-11-26",
-      "source": "nanguan",
-      "tags": [
-        "民生"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "乘势而上开新局 履职尽责谱华章——长春市二道区第二十届人民...",
-      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202611/t20261126_3528110.html",
-      "date": "2026-11-26",
-      "source": "erdao",
-      "tags": [],
-      "source_name": "动燃二道",
-      "source_type": "微信公众号",
-      "source_home": "http://www.ccerdao.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "二道区新泰社区：园社联动暖童心 亲子相伴乐融融",
-      "url": "http://www.ccerdao.gov.cn/gzdt/jzdt1/202611/t20261126_3528116.html",
-      "date": "2026-11-26",
-      "source": "erdao",
-      "tags": [
-        "民生"
-      ],
-      "source_name": "动燃二道",
-      "source_type": "微信公众号",
-      "source_home": "http://www.ccerdao.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "央媒眼中的吉林（2026.11.26）丨新能源持续拉长价值链条 “大图...",
-      "url": "https://mp.weixin.qq.com/s/ene9moeDz0Jgi8Lg48cnng",
-      "date": "2026-11-26",
-      "source": "ccwh",
-      "tags": [
         "公众号"
       ],
       "source_name": "长春文旅",
