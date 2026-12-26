@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T03:50+08:00",
+  "updated_at": "2026-12-26T10:59+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 196,
-  "today_count": 1,
+  "total": 201,
+  "today_count": 5,
   "sources": [
     {
       "id": "jlfabu",
@@ -67,17 +67,58 @@
       "is_top": true
     },
     {
-      "title": "护航长春大冬会！吉林省十项出入境措施发布",
-      "url": "http://www.jl.gov.cn/yaowen/202612/t20261225_3697697.html",
-      "date": "2026-12-25",
+      "title": "大冬会“热”了冰雪经济——写在长春大冬会开幕倒计时20天之际",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261226_3697988.html",
+      "date": "2026-12-26",
       "source": "jlgov",
       "tags": [
-        "大冬会"
+        "大冬会",
+        "冰雪",
+        "产业"
       ],
       "source_name": "吉林省政府网",
       "source_type": "政府网站",
       "source_home": "http://www.jl.gov.cn/",
       "is_top": true
+    },
+    {
+      "title": "连茂君调研文化产业发展情况",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261226_3539387.html",
+      "date": "2026-12-26",
+      "source": "ccwh",
+      "tags": [
+        "文旅",
+        "产业"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "“阅吉林 悦大冬”冰雪主题新书发布会举行",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261226_3697986.html",
+      "date": "2026-12-26",
+      "source": "jlfabu",
+      "tags": [
+        "大冬会",
+        "冰雪"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "全民反恐 共创平安 纪念《中华人民共和国反恐怖主义法》颁布11周年主题宣传活动在长春举办",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261226_3697985.html",
+      "date": "2026-12-26",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
     },
     {
       "title": "2026年旅游促“三交”计划试点名单发布",
@@ -93,6 +134,19 @@
       "is_top": true
     },
     {
+      "title": "护航长春大冬会！吉林省十项出入境措施发布",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261225_3697697.html",
+      "date": "2026-12-25",
+      "source": "jlgov",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "长春市委常委会召开会议",
       "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261225_3538913.html",
       "date": "2026-12-25",
@@ -101,7 +155,7 @@
       "source_name": "长春文旅",
       "source_type": "微信公众号",
       "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "胡玉亭到长春市调研重点企业",
@@ -243,6 +297,20 @@
       "tags": [
         "冰雪",
         "产业"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.25）丨加快构建现代化产业体系 帝王蟹...",
+      "url": "https://mp.weixin.qq.com/s/rbtbQggxO3f0dfGERwOJzw",
+      "date": "2026-12-25",
+      "source": "ccwh",
+      "tags": [
+        "产业",
+        "公众号"
       ],
       "source_name": "长春文旅",
       "source_type": "微信公众号",
