@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T21:15+08:00",
+  "updated_at": "2026-12-28T02:29+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 205,
-  "today_count": 7,
+  "total": 195,
+  "today_count": 0,
   "sources": [
     {
       "id": "jlfabu",
@@ -2488,136 +2488,6 @@
       "source": "ccwh",
       "tags": [
         "文旅"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "丰富冰雪供给激发文旅消费活力——吉林西部双城发力新雪季",
-      "url": "http://whhlyt.jl.gov.cn/stdt/202611/t20261127_9751898.html",
-      "date": "2026-11-27",
-      "source": "youyou",
-      "tags": [
-        "冰雪",
-        "文旅",
-        "产业"
-      ],
-      "source_name": "悠游吉林",
-      "source_type": "微信公众号",
-      "source_home": "http://whhlyt.jl.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "省十四届人大常委会第二十六次会议闭幕",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261127_3528171.html",
-      "date": "2026-11-27",
-      "source": "ccwh",
-      "tags": [],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "南关区扎实推进架空线缆整治 全力保障大冬会市容环境",
-      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202611/t20261127_3528661.html",
-      "date": "2026-11-27",
-      "source": "nanguan",
-      "tags": [
-        "大冬会"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "区文旅局扎实开展安全生产“百日攻坚”综合检查",
-      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202611/t20261127_3528947.html",
-      "date": "2026-11-27",
-      "source": "nanguan",
-      "tags": [
-        "文旅"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "南关区执法局扎实推进大冬会城市环境“百日攻坚”行动",
-      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202611/t20261127_3528655.html",
-      "date": "2026-11-27",
-      "source": "nanguan",
-      "tags": [
-        "大冬会"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "锚定目标聚合力 实干笃行提质效——南关区执法局大冬会城市环境“百日攻...",
-      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202611/t20261127_3528662.html",
-      "date": "2026-11-27",
-      "source": "nanguan",
-      "tags": [
-        "大冬会"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "南关区执法局从严从实推进秋菜撤市收尾管控工作",
-      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202611/t20261127_3528658.html",
-      "date": "2026-11-27",
-      "source": "nanguan",
-      "tags": [],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "守护养老安全线 政策宣讲暖民心",
-      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261127_3528664.html",
-      "date": "2026-11-27",
-      "source": "nanguan",
-      "tags": [
-        "政策",
-        "民生"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "四时俱好，春城有约！长春，向世界发出邀请！",
-      "url": "https://mp.weixin.qq.com/s/o2W69PC4eSS6uEczL-p0cw",
-      "date": "2026-11-27",
-      "source": "ccwh",
-      "tags": [
-        "公众号"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "央媒眼中的吉林（2026.11.27）丨长春大冬会启动“千城万屏”联动...",
-      "url": "https://mp.weixin.qq.com/s/1tRcs5GlJFFcceIASABaSg",
-      "date": "2026-11-27",
-      "source": "ccwh",
-      "tags": [
-        "大冬会",
-        "公众号"
       ],
       "source_name": "长春文旅",
       "source_type": "微信公众号",
