@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T02:05+08:00",
+  "updated_at": "2026-12-27T10:34+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 196,
-  "today_count": 0,
+  "total": 205,
+  "today_count": 7,
   "sources": [
     {
       "id": "jlfabu",
@@ -56,6 +56,93 @@
   ],
   "items": [
     {
+      "title": "国内外旅行商聚首长春 吉林冰雪对接国际客源",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261227_3698007.html",
+      "date": "2026-12-27",
+      "source": "jlgov",
+      "tags": [
+        "冰雪"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "星光熠熠！2026长春冰雪之夜火力全开！",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/tpxw/202612/t20261227_3539406.html",
+      "date": "2026-12-27",
+      "source": "ccwh",
+      "tags": [
+        "冰雪"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "第30届长春冰雪节启幕 第八届冰雪新天地同步开园",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261227_3698005.html",
+      "date": "2026-12-27",
+      "source": "jlgov",
+      "tags": [
+        "冰雪"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "让文明成为最亮的“网络IP” ——白山健康文明上网主题系列活动小记",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261227_3698011.html",
+      "date": "2026-12-27",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "长春工地围挡“换装”迎接大冬会",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261227_3698009.html",
+      "date": "2026-12-27",
+      "source": "jlgov",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "第30届长春冰雪节开幕 长春冰雪新天地同步开园",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261227_3539408.html",
+      "date": "2026-12-27",
+      "source": "ccwh",
+      "tags": [
+        "冰雪"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "“温暖相约，冬季到吉林来玩雪”2026旅行商吉林行活动成功举办",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261227_3539407.html",
+      "date": "2026-12-27",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "黄强到吉网传媒调研并出席吉林省新闻界座谈会 始终把人民放在心中最高位置 用群众喜闻乐见方式讲好吉林故事",
       "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261226_3697982.html",
       "date": "2026-12-26",
@@ -79,7 +166,7 @@
       "source_name": "吉林省政府网",
       "source_type": "政府网站",
       "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "连茂君调研文化产业发展情况",
@@ -93,7 +180,7 @@
       "source_name": "长春文旅",
       "source_type": "微信公众号",
       "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "“阅吉林 悦大冬”冰雪主题新书发布会举行",
@@ -131,6 +218,30 @@
       "source_name": "吉林发布",
       "source_type": "微信公众号",
       "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "第八届长白山粉雪节开幕 胡玉亭出席",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261226_3698002.html",
+      "date": "2026-12-26",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.26）丨首批绿色电制甲醇启运欧洲 冰湖...",
+      "url": "https://mp.weixin.qq.com/s/oJA4V65OEM2IWdlb5VLnWQ",
+      "date": "2026-12-26",
+      "source": "ccwh",
+      "tags": [
+        "公众号"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     },
     {
