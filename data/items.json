@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T14:31+08:00",
+  "updated_at": "2026-12-29T01:48+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 208,
-  "today_count": 9,
+  "total": 217,
+  "today_count": 0,
   "sources": [
     {
       "id": "jlfabu",
@@ -108,6 +108,32 @@
       "is_top": true
     },
     {
+      "title": "吉大科技产业化发展有限公司揭牌成立 胡玉亭出席揭牌仪式",
+      "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261228_3698393.html",
+      "date": "2026-12-28",
+      "source": "jlfabu",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "丁慧东以“四不两直”方式检查景区安全生产工作",
+      "url": "http://www.nanguan.gov.cn/ywdt/zwdt/zfjs/202612/t20261228_3539720.html",
+      "date": "2026-12-28",
+      "source": "nanguan",
+      "tags": [
+        "文旅"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": true
+    },
+    {
       "title": "稳健前行 动能向新——2026年我省重点行业运行观察",
       "url": "http://www.jl.gov.cn/yaowen/202612/t20261228_3698062.html",
       "date": "2026-12-28",
@@ -164,6 +190,98 @@
       "source_name": "吉林省政府网",
       "source_type": "政府网站",
       "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "通化县金斗乡：三十载深耕林下山参 特色产业铺就致富路",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261228_3698356.html",
+      "date": "2026-12-28",
+      "source": "jlgov",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "辉南县抚民镇：发展稻壳炭特色产业 拓宽生态富民新路径",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261228_3698354.html",
+      "date": "2026-12-28",
+      "source": "jlgov",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "笃行实干夯根基 聚力赋能向新程——通化市发展和改革工作五年回顾",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261228_3698352.html",
+      "date": "2026-12-28",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "深耕特色农业 绘就振兴画卷——“十四五”时期通化市农业农村发展纪实",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261228_3698349.html",
+      "date": "2026-12-28",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "通化市：完善卫生健康体系 增进群众健康福祉",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261228_3698348.html",
+      "date": "2026-12-28",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "中国共产党长春市第十五次代表大会隆重开幕",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261228_3539737.html",
+      "date": "2026-12-28",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "自强街道开展“筑牢冬季安全防线 争做文明盛会代言人”冬季安全知识讲座",
+      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202612/t20261228_3539714.html",
+      "date": "2026-12-28",
+      "source": "nanguan",
+      "tags": [],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "筑牢安全防线 守护商户平安——自强街道开展安全培训和应急演练活动",
+      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202612/t20261228_3539709.html",
+      "date": "2026-12-28",
+      "source": "nanguan",
+      "tags": [],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
       "is_top": false
     },
     {
@@ -276,7 +394,7 @@
       "source_name": "吉林发布",
       "source_type": "微信公众号",
       "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "大冬会“热”了冰雪经济——写在长春大冬会开幕倒计时20天之际",
@@ -378,7 +496,7 @@
       "source_name": "南关发布",
       "source_type": "微信公众号",
       "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "2026年旅游促“三交”计划试点名单发布",
@@ -2635,19 +2753,6 @@
         "冰雪",
         "文旅",
         "公众号"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "连茂君顾刚会见中国旅游集团党委书记董事长石岱一行",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261128_3528594.html",
-      "date": "2026-11-28",
-      "source": "ccwh",
-      "tags": [
-        "文旅"
       ],
       "source_name": "长春文旅",
       "source_type": "微信公众号",
