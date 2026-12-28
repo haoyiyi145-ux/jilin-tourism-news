@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T10:51+08:00",
+  "updated_at": "2026-12-28T14:31+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 205,
-  "today_count": 7,
+  "total": 208,
+  "today_count": 9,
   "sources": [
     {
       "id": "jlfabu",
@@ -95,6 +95,19 @@
       "is_top": true
     },
     {
+      "title": "关于“我把吉林唱给你”原创歌曲全国征集活动拟入选“优秀作品”歌曲的公示",
+      "url": "http://whhlyt.jl.gov.cn/zwgk/xxgs/202612/t20261228_9772725.html",
+      "date": "2026-12-28",
+      "source": "jlwh",
+      "tags": [
+        "政策"
+      ],
+      "source_name": "吉林省文旅",
+      "source_type": "政府网站",
+      "source_home": "http://whhlyt.jl.gov.cn/",
+      "is_top": true
+    },
+    {
       "title": "稳健前行 动能向新——2026年我省重点行业运行观察",
       "url": "http://www.jl.gov.cn/yaowen/202612/t20261228_3698062.html",
       "date": "2026-12-28",
@@ -138,6 +151,19 @@
       "source_name": "长春文旅",
       "source_type": "微信公众号",
       "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "我省肉牛 “政策大礼包” 出炉 最高补助200万！",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261228_3698258.html",
+      "date": "2026-12-28",
+      "source": "jlgov",
+      "tags": [
+        "政策"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
       "is_top": false
     },
     {
@@ -573,7 +599,7 @@
       "source_name": "动燃二道",
       "source_type": "微信公众号",
       "source_home": "http://www.ccerdao.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "胡玉亭专题研究服务企业机制设计方案 加快服务企业机制系统重塑 充分调动企业发展内生动力",
@@ -699,6 +725,19 @@
       "source_name": "长春文旅",
       "source_type": "微信公众号",
       "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "“盟心同行·喜迎大冬”健康公益慰问义诊活动",
+      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202612/t20261224_3538956.html",
+      "date": "2026-12-24",
+      "source": "nanguan",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
       "is_top": false
     },
     {
