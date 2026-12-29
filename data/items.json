@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T15:06+08:00",
+  "updated_at": "2026-12-29T23:47+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 228,
-  "today_count": 10,
+  "total": 231,
+  "today_count": 13,
   "sources": [
     {
       "id": "jlfabu",
@@ -174,6 +174,39 @@
       "source_name": "吉林省政府网",
       "source_type": "政府网站",
       "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "黄强主持召开党外人士座谈会 坚定发展信心 认真履职尽责 凝聚起推动吉林全面振兴的强大合力 胡玉亭通报有关情况",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261229_3698742.html",
+      "date": "2026-12-29",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "胡玉亭专题研究审计整改工作 有力有效整改 提升政府治理效能",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261229_3698765.html",
+      "date": "2026-12-29",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "香港校长们走进长春",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261229_3540102.html",
+      "date": "2026-12-29",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     },
     {
