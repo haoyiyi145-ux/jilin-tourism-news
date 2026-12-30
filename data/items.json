@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T14:25+08:00",
+  "updated_at": "2026-12-30T23:09+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 233,
-  "today_count": 5,
+  "total": 239,
+  "today_count": 11,
   "sources": [
     {
       "id": "jlfabu",
@@ -118,6 +118,78 @@
       "source_type": "微信公众号",
       "source_home": "http://www.nanguan.gov.cn/",
       "is_top": true
+    },
+    {
+      "title": "厚植邻里共治的“温暖力量”",
+      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202612/t20261230_3540407.html",
+      "date": "2026-12-30",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "省委常委会召开会议 黄强主持",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261230_3699090.html",
+      "date": "2026-12-30",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "省委科技委员会2026年全体会议召开 坚持以机制创新突破体制障碍 推动教育科技人才产业一体化发展 黄强主持并讲话 胡玉亭出席",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261230_3699092.html",
+      "date": "2026-12-30",
+      "source": "jlfabu",
+      "tags": [
+        "产业",
+        "民生"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "中国共产党长春市第十五次代表大会胜利闭幕",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261230_3540456.html",
+      "date": "2026-12-30",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "二道区召开青联二届三次常委会（扩大）会议暨“青联思享汇”...",
+      "url": "http://www.ccerdao.gov.cn/gzdt/bmdt1/202612/t20261230_3540406.html",
+      "date": "2026-12-30",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "二道区吉星社区：“忆路相伴”送健康 暖心守护迎大冬",
+      "url": "http://www.ccerdao.gov.cn/gzdt/jzdt1/202612/t20261230_3540391.html",
+      "date": "2026-12-30",
+      "source": "erdao",
+      "tags": [
+        "大冬会",
+        "民生"
+      ],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": false
     },
     {
       "title": "吉林查干湖：一湖碧水承文脉 千年渔猎焕新生",
@@ -298,7 +370,7 @@
       "source_name": "吉林省文旅",
       "source_type": "政府网站",
       "source_home": "http://whhlyt.jl.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "大冬会“热”了冰雪经济——写在长春大冬会开幕倒计时20天之际",
