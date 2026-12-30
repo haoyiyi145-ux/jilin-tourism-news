@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T23:09+08:00",
+  "updated_at": "2026-12-31T05:23+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 239,
-  "today_count": 11,
+  "total": 231,
+  "today_count": 0,
   "sources": [
     {
       "id": "jlfabu",
@@ -2921,105 +2921,6 @@
       "source_name": "长春文旅",
       "source_type": "微信公众号",
       "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "吉林省2026—2027新雪季开板暨第32届吉林雾凇冰雪节开幕式举行",
-      "url": "http://whhlyt.jl.gov.cn/stdt/202611/t20261130_9753039.html",
-      "date": "2026-11-30",
-      "source": "youyou",
-      "tags": [
-        "冰雪"
-      ],
-      "source_name": "悠游吉林",
-      "source_type": "微信公众号",
-      "source_home": "http://whhlyt.jl.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "中共长春市委十四届十二次全体会议召开",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261130_3528647.html",
-      "date": "2026-11-30",
-      "source": "ccwh",
-      "tags": [],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "供热服务进社区 温馨提示暖人心",
-      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261130_3529373.html",
-      "date": "2026-11-30",
-      "source": "nanguan",
-      "tags": [
-        "民生"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "鸿城街道组织开展“烟火入邻里 惠民进家门”便民惠民集市活动",
-      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261130_3529374.html",
-      "date": "2026-11-30",
-      "source": "nanguan",
-      "tags": [],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "志愿红点亮街巷 暖服务喜迎大冬",
-      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261130_3529369.html",
-      "date": "2026-11-30",
-      "source": "nanguan",
-      "tags": [
-        "大冬会",
-        "民生"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "联合消防力量 筑牢安全防火墙",
-      "url": "http://www.nanguan.gov.cn/ywdt/jxdt/202611/t20261130_3529371.html",
-      "date": "2026-11-30",
-      "source": "nanguan",
-      "tags": [],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "央媒眼中的吉林（2026.11.30）丨夯实国家粮食安全根基 光电装备...",
-      "url": "https://mp.weixin.qq.com/s/TdlV9W-q7JeyyBgjCESqyA",
-      "date": "2026-11-30",
-      "source": "ccwh",
-      "tags": [
-        "公众号"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "《吉林日报》：合璧成势 向南而兴——写在长春市南关区第二十届人民代表...",
-      "url": "https://mp.weixin.qq.com/s/_k8TJsFf0ZvLDfS-E-OQJA",
-      "date": "2026-11-30",
-      "source": "nanguan",
-      "tags": [
-        "公众号"
-      ],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
       "is_top": false
     }
   ]
