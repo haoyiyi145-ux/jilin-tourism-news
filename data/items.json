@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T23:47+08:00",
+  "updated_at": "2026-12-30T11:31+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 231,
-  "today_count": 13,
+  "total": 233,
+  "today_count": 5,
   "sources": [
     {
       "id": "jlfabu",
@@ -56,6 +56,70 @@
   ],
   "items": [
     {
+      "title": "长春现代化都市圈文旅一体化专题推进会召开",
+      "url": "http://whhlyt.jl.gov.cn/stdt/202612/t20261230_9774371.html",
+      "date": "2026-12-30",
+      "source": "youyou",
+      "tags": [
+        "文旅"
+      ],
+      "source_name": "悠游吉林",
+      "source_type": "微信公众号",
+      "source_home": "http://whhlyt.jl.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "长白天下雪 盛景启新程",
+      "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261230_3698807.html",
+      "date": "2026-12-30",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "长岭：做强粉条产业 赋能乡村振兴",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261230_3698798.html",
+      "date": "2026-12-30",
+      "source": "jlgov",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "长春市文化市场综合行政执法支队召开2026年度工作总结述职大会",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261230_3540153.html",
+      "date": "2026-12-30",
+      "source": "ccwh",
+      "tags": [
+        "文旅"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "改革聚力扬优势 服务业提质展担当",
+      "url": "https://mp.weixin.qq.com/s/LMH7_ZExMe760MFBL02TSw",
+      "date": "2026-12-30",
+      "source": "nanguan",
+      "tags": [
+        "民生",
+        "公众号"
+      ],
+      "source_name": "南关发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.nanguan.gov.cn/",
+      "is_top": true
+    },
+    {
       "title": "吉林查干湖：一湖碧水承文脉 千年渔猎焕新生",
       "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261229_3698502.html",
       "date": "2026-12-29",
@@ -64,7 +128,7 @@
       "source_name": "吉林发布",
       "source_type": "微信公众号",
       "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "扩能提质 潜力十足——我省现代服务业高质量发展综述",
@@ -77,7 +141,7 @@
       "source_name": "吉林省政府网",
       "source_type": "政府网站",
       "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "中国共产党长春市第十五次代表大会隆重开幕",
@@ -88,7 +152,7 @@
       "source_name": "长春文旅",
       "source_type": "微信公众号",
       "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "南关区中医院获批国家口腔医学中心预防口腔专科联盟成员单位",
@@ -101,7 +165,7 @@
       "source_name": "南关发布",
       "source_type": "微信公众号",
       "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "全省医保部门纵深推进医保基金领域专项整治——守好“看病钱” 畅通“就医路”",
@@ -210,19 +274,18 @@
       "is_top": false
     },
     {
-      "title": "大冬会“热”了冰雪经济——写在长春大冬会开幕倒计时20天之际",
-      "url": "http://whhlyt.jl.gov.cn/stdt/202612/t20261228_9772632.html",
-      "date": "2026-12-28",
-      "source": "youyou",
+      "title": "央媒眼中的吉林（2026.12.29）丨长春大冬会筹备进入冲刺期 地下...",
+      "url": "https://mp.weixin.qq.com/s/a7i2UVagoI8gFtRpweMi_A",
+      "date": "2026-12-29",
+      "source": "ccwh",
       "tags": [
         "大冬会",
-        "冰雪",
-        "产业"
+        "公众号"
       ],
-      "source_name": "悠游吉林",
+      "source_name": "长春文旅",
       "source_type": "微信公众号",
-      "source_home": "http://whhlyt.jl.gov.cn/",
-      "is_top": true
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
     },
     {
       "title": "关于“我把吉林唱给你”原创歌曲全国征集活动拟入选“优秀作品”歌曲的公示",
@@ -236,6 +299,21 @@
       "source_type": "政府网站",
       "source_home": "http://whhlyt.jl.gov.cn/",
       "is_top": true
+    },
+    {
+      "title": "大冬会“热”了冰雪经济——写在长春大冬会开幕倒计时20天之际",
+      "url": "http://whhlyt.jl.gov.cn/stdt/202612/t20261228_9772632.html",
+      "date": "2026-12-28",
+      "source": "youyou",
+      "tags": [
+        "大冬会",
+        "冰雪",
+        "产业"
+      ],
+      "source_name": "悠游吉林",
+      "source_type": "微信公众号",
+      "source_home": "http://whhlyt.jl.gov.cn/",
+      "is_top": false
     },
     {
       "title": "沃野蓄新力——我省农产品精深加工一线见闻",
@@ -2870,61 +2948,6 @@
       "source_name": "南关发布",
       "source_type": "微信公众号",
       "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "吉林省2026-2027新雪季开板暨第32届吉林雾凇冰雪节开幕式举行",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261129_3528621.html",
-      "date": "2026-11-29",
-      "source": "ccwh",
-      "tags": [
-        "冰雪"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "连茂君到莲花山生态旅游度假区调研",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202611/t20261129_3528620.html",
-      "date": "2026-11-29",
-      "source": "ccwh",
-      "tags": [
-        "文旅"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "全省开板！国风滑雪+西游NPC引爆新雪季",
-      "url": "https://mp.weixin.qq.com/s/WHUc96b9Df7rD-gs_DMRvQ",
-      "date": "2026-11-29",
-      "source": "ccwh",
-      "tags": [
-        "冰雪",
-        "公众号"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "央媒眼中的吉林（2026.11.29）丨新雪季启幕冰雪旅游持续升温 长...",
-      "url": "https://mp.weixin.qq.com/s/aJy44tF_KkCSFAP2_FNHxw",
-      "date": "2026-11-29",
-      "source": "ccwh",
-      "tags": [
-        "冰雪",
-        "文旅",
-        "公众号"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
       "is_top": false
     }
   ]
