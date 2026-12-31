@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T14:20+08:00",
+  "updated_at": "2026-12-31T23:17+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 247,
-  "today_count": 11,
+  "total": 251,
+  "today_count": 15,
   "sources": [
     {
       "id": "jlfabu",
@@ -105,6 +105,17 @@
       "is_top": true
     },
     {
+      "title": "二道区：议事聚合力 巧解停车难",
+      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202612/t20261231_3540918.html",
+      "date": "2026-12-31",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": true
+    },
+    {
       "title": "胡玉亭专题研究审计整改工作",
       "url": "http://www.jl.gov.cn/szyw/jlyw/sp/202612/t20261231_3699191.html",
       "date": "2026-12-31",
@@ -190,6 +201,43 @@
       "is_top": false
     },
     {
+      "title": "省政府召开党组（扩大）会议、常务会议 胡玉亭主持",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261231_3699496.html",
+      "date": "2026-12-31",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "中共吉林省委十二届十次全体会议暨省委经济工作会议召开 坚定信心 保持定力 迎难而上 攻坚克难 苦干实干 奋力推动吉林全面振兴和高质量发展 黄强主持会议并讲话 胡玉亭总结和部署全省经济工作",
+      "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261231_3699485.html",
+      "date": "2026-12-31",
+      "source": "jlfabu",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "连茂君带领新一届市委常委班子开展党性教育活动并主持召开市委常...",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261231_3540882.html",
+      "date": "2026-12-31",
+      "source": "ccwh",
+      "tags": [
+        "民生"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "改革聚力扬优势 服务业提质展担当",
       "url": "https://mp.weixin.qq.com/s/LMH7_ZExMe760MFBL02TSw",
       "date": "2026-12-30",
@@ -212,7 +260,7 @@
       "source_name": "动燃二道",
       "source_type": "微信公众号",
       "source_home": "http://www.ccerdao.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "长春现代化都市圈文旅一体化专题推进会召开",
@@ -609,7 +657,7 @@
     },
     {
       "title": "吉大科技产业化发展有限公司揭牌成立 胡玉亭出席揭牌仪式",
-      "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261228_3698393.html",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261228_3698393.html",
       "date": "2026-12-28",
       "source": "jlfabu",
       "tags": [
