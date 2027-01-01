@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T14:53+08:00",
+  "updated_at": "2027-01-01T23:50+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 261,
-  "today_count": 10,
+  "total": 262,
+  "today_count": 11,
   "sources": [
     {
       "id": "jlfabu",
@@ -78,6 +78,19 @@
       "source_name": "长春文旅",
       "source_type": "微信公众号",
       "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "长春2027第33届世界大学生冬季运动会火炬传递启动仪式举行 黄强点燃火炬并宣布火炬传递开始 胡玉亭点燃火种盆",
+      "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202701/t20270101_3699567.html",
+      "date": "2027-01-01",
+      "source": "jlfabu",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
       "is_top": true
     },
     {
@@ -181,17 +194,6 @@
       "is_top": false
     },
     {
-      "title": "“凡星闪耀——吉林省2026年度人物盛典”举行",
-      "url": "http://www.jl.gov.cn/yaowen/202612/t20261231_3699107.html",
-      "date": "2026-12-31",
-      "source": "jlfabu",
-      "tags": [],
-      "source_name": "吉林发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
-    },
-    {
       "title": "戏聚春城 梨园勃兴——2027年吉林省新年戏曲晚会侧记",
       "url": "http://whhlyt.jl.gov.cn/stdt/202612/t20261231_9775405.html",
       "date": "2026-12-31",
@@ -212,6 +214,17 @@
       "source_type": "微信公众号",
       "source_home": "http://www.ccerdao.gov.cn/",
       "is_top": true
+    },
+    {
+      "title": "“凡星闪耀——吉林省2026年度人物盛典”举行",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261231_3699107.html",
+      "date": "2026-12-31",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
     },
     {
       "title": "一场大冬会，激活一个都市圈——长春现代化都市圈跨年文旅预览",
@@ -338,7 +351,7 @@
     },
     {
       "title": "中共吉林省委十二届十次全体会议暨省委经济工作会议召开 坚定信心 保持定力 迎难而上 攻坚克难 苦干实干 奋力推动吉林全面振兴和高质量发展 黄强主持会议并讲话 胡玉亭总结和部署全省经济工作",
-      "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261231_3699485.html",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261231_3699485.html",
       "date": "2026-12-31",
       "source": "jlfabu",
       "tags": [
