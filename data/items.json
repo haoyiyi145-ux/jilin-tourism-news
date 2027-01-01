@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T23:17+08:00",
+  "updated_at": "2027-01-01T11:49+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 251,
-  "today_count": 15,
+  "total": 259,
+  "today_count": 8,
   "sources": [
     {
       "id": "jlfabu",
@@ -56,6 +56,107 @@
   ],
   "items": [
     {
+      "title": "促稳求进 动能转换 向新向优——解读我省2026年经济工作",
+      "url": "http://www.jl.gov.cn/yaowen/202701/t20270101_3699543.html",
+      "date": "2027-01-01",
+      "source": "jlgov",
+      "tags": [
+        "产业",
+        "政策"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "吉林省2027新年交响音乐会在长举行",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202701/t20270101_3541016.html",
+      "date": "2027-01-01",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "七项攻坚，吉林发力2027",
+      "url": "http://www.jl.gov.cn/yaowen/202701/t20270101_3699534.html",
+      "date": "2027-01-01",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "以赛聚人气 以旅促消费 长春大冬会“跟着赛事去旅行”全国启动仪式在长举办",
+      "url": "http://www.jl.gov.cn/yaowen/202701/t20270101_3699538.html",
+      "date": "2027-01-01",
+      "source": "jlgov",
+      "tags": [
+        "大冬会",
+        "产业"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "我省发布新型能源体系建设“十五五”规划 到2030年初步建成“三新一强”吉林特色新型能源体系",
+      "url": "http://www.jl.gov.cn/yaowen/202701/t20270101_3699536.html",
+      "date": "2027-01-01",
+      "source": "jlgov",
+      "tags": [
+        "政策"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "薪火启新程 青春赴冰雪 长春大冬会火种分发仪式举行",
+      "url": "http://www.jl.gov.cn/yaowen/202701/t20270101_3699532.html",
+      "date": "2027-01-01",
+      "source": "jlgov",
+      "tags": [
+        "大冬会",
+        "冰雪"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "中共吉林省委十二届十次全体会议暨省委经济工作会议召开",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202701/t20270101_3541014.html",
+      "date": "2027-01-01",
+      "source": "ccwh",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "长春市委常委会召开会议",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202701/t20270101_3541013.html",
+      "date": "2027-01-01",
+      "source": "ccwh",
+      "tags": [],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "“凡星闪耀——吉林省2026年度人物盛典”举行",
       "url": "http://www.jl.gov.cn/yaowen/202612/t20261231_3699107.html",
       "date": "2026-12-31",
@@ -63,20 +164,6 @@
       "tags": [],
       "source_name": "吉林发布",
       "source_type": "微信公众号",
-      "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
-    },
-    {
-      "title": "一场大冬会，激活一个都市圈——长春现代化都市圈跨年文旅预览",
-      "url": "http://www.jl.gov.cn/yaowen/202612/t20261231_3699111.html",
-      "date": "2026-12-31",
-      "source": "jlgov",
-      "tags": [
-        "大冬会",
-        "文旅"
-      ],
-      "source_name": "吉林省政府网",
-      "source_type": "政府网站",
       "source_home": "http://www.jl.gov.cn/",
       "is_top": true
     },
@@ -92,6 +179,31 @@
       "is_top": true
     },
     {
+      "title": "二道区：议事聚合力 巧解停车难",
+      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202612/t20261231_3540918.html",
+      "date": "2026-12-31",
+      "source": "erdao",
+      "tags": [],
+      "source_name": "动燃二道",
+      "source_type": "微信公众号",
+      "source_home": "http://www.ccerdao.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "一场大冬会，激活一个都市圈——长春现代化都市圈跨年文旅预览",
+      "url": "http://www.jl.gov.cn/yaowen/202612/t20261231_3699111.html",
+      "date": "2026-12-31",
+      "source": "jlgov",
+      "tags": [
+        "大冬会",
+        "文旅"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "定了！长春大冬会火炬传递1月1日启程！",
       "url": "http://wglj.changchun.gov.cn/sy_44789/tpxw/202612/t20261231_3540624.html",
       "date": "2026-12-31",
@@ -102,18 +214,7 @@
       "source_name": "长春文旅",
       "source_type": "微信公众号",
       "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": true
-    },
-    {
-      "title": "二道区：议事聚合力 巧解停车难",
-      "url": "http://www.ccerdao.gov.cn/gzdt/zwdt/202612/t20261231_3540918.html",
-      "date": "2026-12-31",
-      "source": "erdao",
-      "tags": [],
-      "source_name": "动燃二道",
-      "source_type": "微信公众号",
-      "source_home": "http://www.ccerdao.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "胡玉亭专题研究审计整改工作",
@@ -231,6 +332,31 @@
       "source": "ccwh",
       "tags": [
         "民生"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "吉林省2027新年交响音乐会在长举行 黄强胡玉亭出席",
+      "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202612/t20261231_3699526.html",
+      "date": "2026-12-31",
+      "source": "jlfabu",
+      "tags": [],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2026.12.31）丨长春大冬会火炬将于1月1日在长春...",
+      "url": "https://mp.weixin.qq.com/s/58Galki4HBVzXTveUOvjlg",
+      "date": "2026-12-31",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "公众号"
       ],
       "source_name": "长春文旅",
       "source_type": "微信公众号",
@@ -3136,30 +3262,6 @@
       "source": "ccwh",
       "tags": [
         "大冬会",
-        "公众号"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "胡玉亭专题研究自然保护地整合优化工作",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261201_3529037.html",
-      "date": "2026-12-01",
-      "source": "ccwh",
-      "tags": [],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "央媒眼中的吉林（2026.12.1）丨全球单体最大碳纤维制品基地落户 ...",
-      "url": "https://mp.weixin.qq.com/s/Pl3wcaRny6bXz1cPDIS01w",
-      "date": "2026-12-01",
-      "source": "ccwh",
-      "tags": [
         "公众号"
       ],
       "source_name": "长春文旅",
