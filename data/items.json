@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T21:45+08:00",
+  "updated_at": "2027-01-03T03:26+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 265,
-  "today_count": 5,
+  "total": 262,
+  "today_count": 0,
   "sources": [
     {
       "id": "jlfabu",
@@ -3296,46 +3296,6 @@
       "source": "ccwh",
       "tags": [
         "大冬会",
-        "公众号"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "长春吉林两市共同召开大冬会冲刺阶段推进会",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261203_3530192.html",
-      "date": "2026-12-03",
-      "source": "ccwh",
-      "tags": [
-        "大冬会"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "南关区吉康之家开展年度康复之星、志愿者之星颁奖活动",
-      "url": "http://www.nanguan.gov.cn/ywdt/bmdt/202612/t20261203_3530300.html",
-      "date": "2026-12-03",
-      "source": "nanguan",
-      "tags": [],
-      "source_name": "南关发布",
-      "source_type": "微信公众号",
-      "source_home": "http://www.nanguan.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "央媒眼中的吉林（2026.12.3）丨冰雪假期正式开启 非遗项目亮相世...",
-      "url": "https://mp.weixin.qq.com/s/VHavSnHHskV_0p9HhwdUkg",
-      "date": "2026-12-03",
-      "source": "ccwh",
-      "tags": [
-        "冰雪",
-        "文旅",
-        "产业",
         "公众号"
       ],
       "source_name": "长春文旅",
