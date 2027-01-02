@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T23:50+08:00",
+  "updated_at": "2027-01-02T11:29+08:00",
   "timezone": "Asia/Shanghai",
-  "total": 262,
-  "today_count": 11,
+  "total": 265,
+  "today_count": 5,
   "sources": [
     {
       "id": "jlfabu",
@@ -56,6 +56,69 @@
   ],
   "items": [
     {
+      "title": "薪火传递迎盛会 冰雪青春筑荣光",
+      "url": "http://www.jl.gov.cn/szyw/jlyw/tp/202701/t20270102_3699585.html",
+      "date": "2027-01-02",
+      "source": "jlfabu",
+      "tags": [
+        "冰雪"
+      ],
+      "source_name": "吉林发布",
+      "source_type": "微信公众号",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "不回避阵痛，不重回老路——吉林经济工作部署背后的路径抉择",
+      "url": "http://www.jl.gov.cn/yaowen/202701/t20270102_3699584.html",
+      "date": "2027-01-02",
+      "source": "jlgov",
+      "tags": [
+        "产业"
+      ],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "连茂君顾刚到长春大冬会主运行中心调研并慰问一线工作人员",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202701/t20270102_3541045.html",
+      "date": "2027-01-02",
+      "source": "ccwh",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": true
+    },
+    {
+      "title": "吉林省第四次全国农业普查现场登记工作启动",
+      "url": "http://www.jl.gov.cn/yaowen/202701/t20270102_3699583.html",
+      "date": "2027-01-02",
+      "source": "jlgov",
+      "tags": [],
+      "source_name": "吉林省政府网",
+      "source_type": "政府网站",
+      "source_home": "http://www.jl.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "长春2027第33届世界大学生冬季运动会火炬传递启动仪式举行",
+      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202701/t20270102_3541046.html",
+      "date": "2027-01-02",
+      "source": "ccwh",
+      "tags": [
+        "大冬会"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
       "title": "促稳求进 动能转换 向新向优——解读我省2026年经济工作",
       "url": "http://www.jl.gov.cn/yaowen/202701/t20270101_3699543.html",
       "date": "2027-01-01",
@@ -67,7 +130,7 @@
       "source_name": "吉林省政府网",
       "source_type": "政府网站",
       "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "吉林省2027新年交响音乐会在长举行",
@@ -78,7 +141,7 @@
       "source_name": "长春文旅",
       "source_type": "微信公众号",
       "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "长春2027第33届世界大学生冬季运动会火炬传递启动仪式举行 黄强点燃火炬并宣布火炬传递开始 胡玉亭点燃火种盆",
@@ -91,7 +154,7 @@
       "source_name": "吉林发布",
       "source_type": "微信公众号",
       "source_home": "http://www.jl.gov.cn/",
-      "is_top": true
+      "is_top": false
     },
     {
       "title": "七项攻坚，吉林发力2027",
@@ -187,6 +250,20 @@
       "source": "ccwh",
       "tags": [
         "文旅"
+      ],
+      "source_name": "长春文旅",
+      "source_type": "微信公众号",
+      "source_home": "http://wglj.changchun.gov.cn/",
+      "is_top": false
+    },
+    {
+      "title": "央媒眼中的吉林（2027.1.1）丨长春大冬会火炬传递仪式启动",
+      "url": "https://mp.weixin.qq.com/s/BlEpN9A8twSE2hs8dZRXSA",
+      "date": "2027-01-01",
+      "source": "ccwh",
+      "tags": [
+        "大冬会",
+        "公众号"
       ],
       "source_name": "长春文旅",
       "source_type": "微信公众号",
@@ -3259,46 +3336,6 @@
         "冰雪",
         "文旅",
         "产业",
-        "公众号"
-      ],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "吉林陆续发放3000万冰雪旅游电子消费券",
-      "url": "http://whhlyt.jl.gov.cn/stdt/202612/t20261202_9754614.html",
-      "date": "2026-12-02",
-      "source": "youyou",
-      "tags": [
-        "冰雪",
-        "文旅",
-        "产业"
-      ],
-      "source_name": "悠游吉林",
-      "source_type": "微信公众号",
-      "source_home": "http://whhlyt.jl.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "这是雪假，也是日常",
-      "url": "http://wglj.changchun.gov.cn/sy_44789/bmdt/202612/t20261202_3529413.html",
-      "date": "2026-12-02",
-      "source": "ccwh",
-      "tags": [],
-      "source_name": "长春文旅",
-      "source_type": "微信公众号",
-      "source_home": "http://wglj.changchun.gov.cn/",
-      "is_top": false
-    },
-    {
-      "title": "央媒眼中的吉林（2026.12.2）丨全力护航长春大冬会 “智暖小屋”...",
-      "url": "https://mp.weixin.qq.com/s/l3Ui88oJq__1COC4ozaAwQ",
-      "date": "2026-12-02",
-      "source": "ccwh",
-      "tags": [
-        "大冬会",
         "公众号"
       ],
       "source_name": "长春文旅",
